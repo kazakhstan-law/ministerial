@@ -23,10 +23,16 @@ versions:
   cause:
     code: '21543'
     key: V040003142_
+- date: 2004-10-08
+  languages:
+  - kaz
+  cause:
+    code: '21543'
+    key: V040003142_
 version_date:
-  rus: 2004-09-09
+  kaz: 2004-10-08
 source:
-  rus: https://zan.gov.kz/client/#!/doc/15421/rus/09.09.2004
+  kaz: https://zan.gov.kz/client/#!/doc/15421/kaz/08.10.2004
 caused_by:
   code: '21543'
   key: V040003142_
