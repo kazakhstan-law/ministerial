@@ -30,10 +30,16 @@ versions:
   cause:
     code: '18349'
     key: V040002681_
+- date: 2004-01-26
+  languages:
+  - kaz
+  cause:
+    code: '18349'
+    key: V040002681_
 version_date:
-  rus: 2004-01-21
+  kaz: 2004-01-26
 source:
-  rus: https://zan.gov.kz/client/#!/doc/9613/rus/21.01.2004
+  kaz: https://zan.gov.kz/client/#!/doc/9613/kaz/26.01.2004
 caused_by:
   code: '18349'
   key: V040002681_
