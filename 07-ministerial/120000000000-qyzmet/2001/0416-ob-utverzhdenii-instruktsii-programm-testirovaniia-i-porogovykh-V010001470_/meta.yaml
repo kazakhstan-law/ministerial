@@ -23,10 +23,16 @@ versions:
   cause:
     code: '10556'
     key: V010001686_
+- date: 2001-11-29
+  languages:
+  - kaz
+  cause:
+    code: '10556'
+    key: V010001686_
 version_date:
-  rus: 2001-11-19
+  kaz: 2001-11-29
 source:
-  rus: https://zan.gov.kz/client/#!/doc/8645/rus/19.11.2001
+  kaz: https://zan.gov.kz/client/#!/doc/8645/kaz/29.11.2001
 caused_by:
   code: '10556'
   key: V010001686_
