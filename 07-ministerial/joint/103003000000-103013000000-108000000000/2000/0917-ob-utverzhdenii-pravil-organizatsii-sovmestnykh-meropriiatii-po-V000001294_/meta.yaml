@@ -24,10 +24,16 @@ versions:
   cause:
     code: '8752'
     key: V010001479_
+- date: 2001-03-12
+  languages:
+  - rus
+  cause:
+    code: '8752'
+    key: V010001479_
 version_date:
-  kaz: 2001-02-13
+  rus: 2001-03-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/7431/kaz/13.02.2001
+  rus: https://zan.gov.kz/client/#!/doc/7431/rus/12.03.2001
 caused_by:
   code: '8752'
   key: V010001479_
