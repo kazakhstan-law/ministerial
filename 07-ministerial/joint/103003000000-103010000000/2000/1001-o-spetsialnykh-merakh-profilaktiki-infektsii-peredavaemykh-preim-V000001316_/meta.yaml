@@ -18,7 +18,10 @@ versions:
 - date: 2000-10-01
   languages:
   - rus
+- date: 2000-10-04
+  languages:
+  - kaz
 version_date:
-  rus: 2000-10-01
+  kaz: 2000-10-04
 source:
-  rus: https://zan.gov.kz/client/#!/doc/7559/rus/01.10.2000
+  kaz: https://zan.gov.kz/client/#!/doc/7559/kaz/04.10.2000
