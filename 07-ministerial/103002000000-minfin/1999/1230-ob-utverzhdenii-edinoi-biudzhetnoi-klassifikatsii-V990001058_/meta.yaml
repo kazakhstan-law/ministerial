@@ -252,10 +252,16 @@ versions:
   cause:
     code: '12741'
     key: V020001920_
+- date: 2002-07-16
+  languages:
+  - kaz
+  cause:
+    code: '12741'
+    key: V020001920_
 version_date:
-  rus: 2002-07-09
+  kaz: 2002-07-16
 source:
-  rus: https://zan.gov.kz/client/#!/doc/5419/rus/09.07.2002
+  kaz: https://zan.gov.kz/client/#!/doc/5419/kaz/16.07.2002
 caused_by:
   code: '12741'
   key: V020001920_
