@@ -64,10 +64,16 @@ versions:
   cause:
     code: '10072'
     key: V010001649_
+- date: 2001-08-20
+  languages:
+  - kaz
+  cause:
+    code: '10072'
+    key: V010001649_
 version_date:
-  rus: 2001-08-14
+  kaz: 2001-08-20
 source:
-  rus: https://zan.gov.kz/client/#!/doc/3440/rus/14.08.2001
+  kaz: https://zan.gov.kz/client/#!/doc/3440/kaz/20.08.2001
 caused_by:
   code: '10072'
   key: V010001649_
