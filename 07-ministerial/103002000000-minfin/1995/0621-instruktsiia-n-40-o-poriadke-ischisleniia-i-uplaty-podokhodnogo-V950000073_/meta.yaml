@@ -24,9 +24,10 @@ versions:
   - rus
   cause:
     code: V970000050_
+- date: 1997-09-29
+  languages:
+  - rus
 version_date:
-  rus: 1997-07-28
+  rus: 1997-09-29
 source:
-  rus: https://zan.gov.kz/client/#!/doc/501/rus/28.07.1997
-caused_by:
-  code: V970000050_
+  rus: https://zan.gov.kz/client/#!/doc/501/rus/29.09.1997
