@@ -23,10 +23,16 @@ versions:
   cause:
     code: '12039'
     key: V020001841_
+- date: 2002-03-31
+  languages:
+  - rus
+  cause:
+    code: '12039'
+    key: V020001841_
 version_date:
-  kaz: 2002-03-21
+  rus: 2002-03-31
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/9524/kaz/21.03.2002
+  rus: https://zan.gov.kz/client/#!/doc/9524/rus/31.03.2002
 caused_by:
   code: '12039'
   key: V020001841_
