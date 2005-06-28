@@ -16,7 +16,10 @@ versions:
 - date: 2005-06-23
   languages:
   - rus
+- date: 2005-06-28
+  languages:
+  - kaz
 version_date:
-  rus: 2005-06-23
+  kaz: 2005-06-28
 source:
-  rus: https://zan.gov.kz/client/#!/doc/24936/rus/23.06.2005
+  kaz: https://zan.gov.kz/client/#!/doc/24936/kaz/28.06.2005
