@@ -66,10 +66,16 @@ versions:
   cause:
     code: '35866'
     key: V070005002_
+- date: 2007-09-06
+  languages:
+  - kaz
+  cause:
+    code: '35866'
+    key: V070005002_
 version_date:
-  rus: 2007-09-03
+  kaz: 2007-09-06
 source:
-  rus: https://zan.gov.kz/client/#!/doc/14638/rus/03.09.2007
+  kaz: https://zan.gov.kz/client/#!/doc/14638/kaz/06.09.2007
 caused_by:
   code: '35866'
   key: V070005002_
