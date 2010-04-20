@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2010-04-20
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '52091'
+    key: V100006185_
 version_date:
-  kaz: 2003-12-13
-  rus: 2003-12-13
+  kaz: 2010-04-20
+  rus: 2010-04-20
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/17876/kaz/13.12.2003
-  rus: https://zan.gov.kz/client/#!/doc/17876/rus/13.12.2003
+  kaz: https://zan.gov.kz/client/#!/doc/17876/kaz/20.04.2010
+  rus: https://zan.gov.kz/client/#!/doc/17876/rus/20.04.2010
+caused_by:
+  code: '52091'
+  key: V100006185_
+  requisite: Приказ Министра юстиции Республики Казахстан от 20 апреля 2010 года № 129. Зарегистрирован в Министерстве юстиции Республики Казахстан 22 апреля 2010 года № 6185
+  title:
+    rus: О внесении изменений в некоторые приказы Министра юстиции Республики Казахстан
+    kaz: Қазақстан Республикасы Әділет министрінің кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/52091/rus
