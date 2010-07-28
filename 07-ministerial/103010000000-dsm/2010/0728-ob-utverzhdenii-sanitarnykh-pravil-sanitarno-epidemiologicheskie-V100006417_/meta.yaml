@@ -16,7 +16,10 @@ versions:
 - date: 2010-07-27
   languages:
   - kaz
+- date: 2010-07-28
+  languages:
+  - rus
 version_date:
-  kaz: 2010-07-27
+  rus: 2010-07-28
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/54355/kaz/27.07.2010
+  rus: https://zan.gov.kz/client/#!/doc/54355/rus/28.07.2010
