@@ -31,12 +31,16 @@ versions:
   cause:
     code: '53311'
     key: V100006298_
+- date: 2010-09-01
+  languages:
+  - kaz
+  cause:
+    code: '53311'
+    key: V100006298_
 version_date:
-  kaz: 2010-05-28
-  rus: 2010-05-28
+  kaz: 2010-09-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/37335/kaz/28.05.2010
-  rus: https://zan.gov.kz/client/#!/doc/37335/rus/28.05.2010
+  kaz: https://zan.gov.kz/client/#!/doc/37335/kaz/01.09.2010
 caused_by:
   code: '53311'
   key: V100006298_
