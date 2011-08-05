@@ -30,10 +30,16 @@ versions:
   cause:
     code: '60337'
     key: V1100007140
+- date: 2011-08-05
+  languages:
+  - rus
+  cause:
+    code: '60337'
+    key: V1100007140
 version_date:
-  kaz: 2011-05-08
+  rus: 2011-08-05
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/29338/kaz/08.05.2011
+  rus: https://zan.gov.kz/client/#!/doc/29338/rus/05.08.2011
 caused_by:
   code: '60337'
   key: V1100007140
