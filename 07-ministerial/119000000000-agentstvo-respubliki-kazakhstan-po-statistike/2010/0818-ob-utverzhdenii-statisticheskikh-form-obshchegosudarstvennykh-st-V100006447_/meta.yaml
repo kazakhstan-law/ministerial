@@ -24,12 +24,16 @@ versions:
   cause:
     code: '59977'
     key: V1100007060
+- date: 2012-01-01
+  languages:
+  - rus
+  cause:
+    code: '59977'
+    key: V1100007060
 version_date:
-  kaz: 2011-06-03
-  rus: 2011-06-03
+  rus: 2012-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/54529/kaz/03.06.2011
-  rus: https://zan.gov.kz/client/#!/doc/54529/rus/03.06.2011
+  rus: https://zan.gov.kz/client/#!/doc/54529/rus/01.01.2012
 caused_by:
   code: '59977'
   key: V1100007060
