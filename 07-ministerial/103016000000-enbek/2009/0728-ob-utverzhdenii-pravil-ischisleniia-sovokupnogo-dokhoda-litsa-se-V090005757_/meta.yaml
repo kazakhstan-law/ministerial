@@ -32,12 +32,19 @@ versions:
   cause:
     code: '60303'
     key: V1100007144
+- date: 2012-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '60303'
+    key: V1100007144
 version_date:
-  kaz: 2011-08-05
-  rus: 2011-08-05
+  kaz: 2012-01-01
+  rus: 2012-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/47598/kaz/05.08.2011
-  rus: https://zan.gov.kz/client/#!/doc/47598/rus/05.08.2011
+  kaz: https://zan.gov.kz/client/#!/doc/47598/kaz/01.01.2012
+  rus: https://zan.gov.kz/client/#!/doc/47598/rus/01.01.2012
 caused_by:
   code: '60303'
   key: V1100007144
