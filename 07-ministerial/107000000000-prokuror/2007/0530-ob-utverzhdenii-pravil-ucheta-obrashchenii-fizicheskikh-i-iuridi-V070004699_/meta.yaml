@@ -26,12 +26,16 @@ versions:
   cause:
     code: '61692'
     key: V1100007315
+- date: 2012-02-01
+  languages:
+  - rus
+  cause:
+    code: '61692'
+    key: V1100007315
 version_date:
-  kaz: 2011-11-16
-  rus: 2011-11-16
+  rus: 2012-02-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/33565/kaz/16.11.2011
-  rus: https://zan.gov.kz/client/#!/doc/33565/rus/16.11.2011
+  rus: https://zan.gov.kz/client/#!/doc/33565/rus/01.02.2012
 caused_by:
   code: '61692'
   key: V1100007315
