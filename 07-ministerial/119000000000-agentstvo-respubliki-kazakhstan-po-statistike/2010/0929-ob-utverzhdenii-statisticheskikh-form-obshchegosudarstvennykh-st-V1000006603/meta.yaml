@@ -38,12 +38,19 @@ versions:
   cause:
     code: '67544'
     key: V1200007827
+- date: 2013-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '67544'
+    key: V1200007827
 version_date:
-  kaz: 2012-06-28
-  rus: 2012-06-28
+  kaz: 2013-01-01
+  rus: 2013-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/55589/kaz/28.06.2012
-  rus: https://zan.gov.kz/client/#!/doc/55589/rus/28.06.2012
+  kaz: https://zan.gov.kz/client/#!/doc/55589/kaz/01.01.2013
+  rus: https://zan.gov.kz/client/#!/doc/55589/rus/01.01.2013
 caused_by:
   code: '67544'
   key: V1200007827
