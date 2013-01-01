@@ -24,12 +24,19 @@ versions:
   cause:
     code: '67312'
     key: V1200007873
+- date: 2013-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '67312'
+    key: V1200007873
 version_date:
-  kaz: 2012-07-24
-  rus: 2012-07-24
+  kaz: 2013-01-01
+  rus: 2013-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/54527/kaz/24.07.2012
-  rus: https://zan.gov.kz/client/#!/doc/54527/rus/24.07.2012
+  kaz: https://zan.gov.kz/client/#!/doc/54527/kaz/01.01.2013
+  rus: https://zan.gov.kz/client/#!/doc/54527/rus/01.01.2013
 caused_by:
   code: '67312'
   key: V1200007873
