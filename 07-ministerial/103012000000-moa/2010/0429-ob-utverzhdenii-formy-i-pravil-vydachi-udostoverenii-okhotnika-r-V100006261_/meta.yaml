@@ -25,12 +25,19 @@ versions:
   cause:
     code: '68891'
     key: V1200008108
+- date: 2013-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '68891'
+    key: V1200008108
 version_date:
-  kaz: 2012-10-24
-  rus: 2012-10-24
+  kaz: 2013-01-01
+  rus: 2013-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/52931/kaz/24.10.2012
-  rus: https://zan.gov.kz/client/#!/doc/52931/rus/24.10.2012
+  kaz: https://zan.gov.kz/client/#!/doc/52931/kaz/01.01.2013
+  rus: https://zan.gov.kz/client/#!/doc/52931/rus/01.01.2013
 caused_by:
   code: '68891'
   key: V1200008108
