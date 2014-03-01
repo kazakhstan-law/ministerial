@@ -24,12 +24,19 @@ versions:
   cause:
     code: '77138'
     key: V1300009076
+- date: 2014-03-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '77138'
+    key: V1300009076
 version_date:
-  kaz: 2013-12-11
-  rus: 2013-12-11
+  kaz: 2014-03-01
+  rus: 2014-03-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/71689/kaz/11.12.2013
-  rus: https://zan.gov.kz/client/#!/doc/71689/rus/11.12.2013
+  kaz: https://zan.gov.kz/client/#!/doc/71689/kaz/01.03.2014
+  rus: https://zan.gov.kz/client/#!/doc/71689/rus/01.03.2014
 caused_by:
   code: '77138'
   key: V1300009076
