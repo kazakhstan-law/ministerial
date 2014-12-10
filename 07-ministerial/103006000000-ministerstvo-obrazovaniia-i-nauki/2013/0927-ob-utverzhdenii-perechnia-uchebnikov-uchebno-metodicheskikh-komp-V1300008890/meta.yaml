@@ -31,12 +31,22 @@ versions:
   cause:
     code: '84168'
     key: V14H0009800
+- date: 2014-12-10
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '84168'
+    key: V14H0009800
+  also_caused_by:
+  - code: '85465'
+    key: V14H0010008
 version_date:
-  kaz: 2014-09-10
-  rus: 2014-09-10
+  kaz: 2014-12-10
+  rus: 2014-12-10
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/75267/kaz/10.09.2014
-  rus: https://zan.gov.kz/client/#!/doc/75267/rus/10.09.2014
+  kaz: https://zan.gov.kz/client/#!/doc/75267/kaz/10.12.2014
+  rus: https://zan.gov.kz/client/#!/doc/75267/rus/10.12.2014
 caused_by:
   code: '84168'
   key: V14H0009800
