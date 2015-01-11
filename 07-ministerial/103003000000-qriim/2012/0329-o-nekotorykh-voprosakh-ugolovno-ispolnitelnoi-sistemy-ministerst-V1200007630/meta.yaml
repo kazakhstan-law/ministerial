@@ -48,12 +48,19 @@ versions:
   cause:
     code: '85321'
     key: V14C0009757
+- date: 2015-01-11
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '85321'
+    key: V14C0009757
 version_date:
-  kaz: 2015-01-01
-  rus: 2015-01-01
+  kaz: 2015-01-11
+  rus: 2015-01-11
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/67387/kaz/01.01.2015
-  rus: https://zan.gov.kz/client/#!/doc/67387/rus/01.01.2015
+  kaz: https://zan.gov.kz/client/#!/doc/67387/kaz/11.01.2015
+  rus: https://zan.gov.kz/client/#!/doc/67387/rus/11.01.2015
 caused_by:
   code: '85321'
   key: V14C0009757
