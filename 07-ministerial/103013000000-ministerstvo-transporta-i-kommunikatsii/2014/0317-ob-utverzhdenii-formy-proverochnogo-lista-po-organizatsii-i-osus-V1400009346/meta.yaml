@@ -19,9 +19,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2015-10-30
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '95558'
+    key: G15L0001025
 version_date:
-  kaz: 2014-03-17
-  rus: 2014-03-17
+  kaz: 2015-10-30
+  rus: 2015-10-30
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/80401/kaz/17.03.2014
-  rus: https://zan.gov.kz/client/#!/doc/80401/rus/17.03.2014
+  kaz: https://zan.gov.kz/client/#!/doc/80401/kaz/30.10.2015
+  rus: https://zan.gov.kz/client/#!/doc/80401/rus/30.10.2015
+caused_by:
+  code: '95558'
+  key: G15L0001025
+  requisite: Приказ от 30.10.2015 № 1025, Министерство по инвестициям и развитию Республики Казахстан
+  title:
+    rus: О признании утратившими силу некоторых приказов Министра транспорта и коммуникаций Республики Казахстан
+    kaz: Қазақстан Республикасы Көлік және коммуникация министрінің кейбір бұйрықтарының күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/95558/rus
