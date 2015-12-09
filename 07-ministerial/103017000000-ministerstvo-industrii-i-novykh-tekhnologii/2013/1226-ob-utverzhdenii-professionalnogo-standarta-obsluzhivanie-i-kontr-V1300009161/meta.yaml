@@ -24,10 +24,13 @@ versions:
     code: '96524'
     key: G15V0000704
 version_date:
+  kaz: 2013-12-26
   rus: 2015-12-09
 source:
+  kaz: https://zan.gov.kz/client/#!/doc/77949/kaz/26.12.2013
   rus: https://zan.gov.kz/client/#!/doc/77949/rus/09.12.2015
-caused_by:
+repealed_on: 2015-12-30
+repealed_by:
   code: '96524'
   key: G15V0000704
   requisite: Приказ от 09.12.2015 № 704, Министерство энергетики Республики Казахстан
