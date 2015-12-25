@@ -27,7 +27,10 @@ versions:
   cause:
     code: '99636'
     key: V1500013093
+- date: 2015-12-25
+  languages:
+  - kaz
 version_date:
-  kaz: 2015-12-22
+  kaz: 2015-12-25
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/89593/kaz/22.12.2015
+  kaz: https://zan.gov.kz/client/#!/doc/89593/kaz/25.12.2015
