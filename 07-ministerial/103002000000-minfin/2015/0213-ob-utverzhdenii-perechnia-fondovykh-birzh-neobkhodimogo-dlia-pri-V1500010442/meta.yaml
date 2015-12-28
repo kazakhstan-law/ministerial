@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/87856/kaz/13.02.2015
   rus: https://zan.gov.kz/client/#!/doc/87856/rus/13.02.2015
+repealed_on: 2016-01-01
+repealed_by:
+  code: '97500'
+  key: G15E0000691
+  requisite: Приказ Министра финансов Республики Казахстан от 28 декабря 2015 года № 691
+  title:
+    rus: О признании утратившими силу некоторых приказов
+    kaz: Кейбір бұйрықтардың күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/97500/rus
