@@ -38,12 +38,22 @@ versions:
   cause:
     code: '84654'
     key: V14W0009889
+- date: 2015-12-30
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '84654'
+    key: V14W0009889
+  also_caused_by:
+  - code: '99106'
+    key: V1500013049
 version_date:
-  kaz: 2015-01-01
-  rus: 2015-01-01
+  kaz: 2015-12-30
+  rus: 2015-12-30
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/63512/kaz/01.01.2015
-  rus: https://zan.gov.kz/client/#!/doc/63512/rus/01.01.2015
+  kaz: https://zan.gov.kz/client/#!/doc/63512/kaz/30.12.2015
+  rus: https://zan.gov.kz/client/#!/doc/63512/rus/30.12.2015
 caused_by:
   code: '84654'
   key: V14W0009889
