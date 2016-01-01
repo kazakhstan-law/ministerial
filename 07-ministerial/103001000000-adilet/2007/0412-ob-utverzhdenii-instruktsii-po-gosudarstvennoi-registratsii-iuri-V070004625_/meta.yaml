@@ -101,12 +101,19 @@ versions:
   cause:
     code: '95945'
     key: V1500012343
+- date: 2016-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '95945'
+    key: V1500012343
 version_date:
-  kaz: 2015-11-27
-  rus: 2015-11-27
+  kaz: 2016-01-01
+  rus: 2016-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/32894/kaz/27.11.2015
-  rus: https://zan.gov.kz/client/#!/doc/32894/rus/27.11.2015
+  kaz: https://zan.gov.kz/client/#!/doc/32894/kaz/01.01.2016
+  rus: https://zan.gov.kz/client/#!/doc/32894/rus/01.01.2016
 caused_by:
   code: '95945'
   key: V1500012343
