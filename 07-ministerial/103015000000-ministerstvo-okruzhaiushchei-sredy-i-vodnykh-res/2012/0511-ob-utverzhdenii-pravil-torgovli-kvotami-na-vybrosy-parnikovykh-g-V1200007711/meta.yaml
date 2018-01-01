@@ -31,12 +31,19 @@ versions:
   cause:
     code: '105547'
     key: V1600014116
+- date: 2018-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '105547'
+    key: V1600014116
 version_date:
-  kaz: 2016-07-12
-  rus: 2016-07-12
+  kaz: 2018-01-01
+  rus: 2018-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/65964/kaz/12.07.2016
-  rus: https://zan.gov.kz/client/#!/doc/65964/rus/12.07.2016
+  kaz: https://zan.gov.kz/client/#!/doc/65964/kaz/01.01.2018
+  rus: https://zan.gov.kz/client/#!/doc/65964/rus/01.01.2018
 caused_by:
   code: '105547'
   key: V1600014116
