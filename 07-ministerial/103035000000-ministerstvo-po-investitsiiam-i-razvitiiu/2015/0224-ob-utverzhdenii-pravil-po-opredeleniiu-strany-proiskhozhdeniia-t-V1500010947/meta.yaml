@@ -38,12 +38,19 @@ versions:
   cause:
     code: '125681'
     key: V1800017683
+- date: 2019-04-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '125681'
+    key: V1800017683
 version_date:
-  kaz: 2018-10-12
-  rus: 2018-10-12
+  kaz: 2019-04-01
+  rus: 2019-04-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/90095/kaz/12.10.2018
-  rus: https://zan.gov.kz/client/#!/doc/90095/rus/12.10.2018
+  kaz: https://zan.gov.kz/client/#!/doc/90095/kaz/01.04.2019
+  rus: https://zan.gov.kz/client/#!/doc/90095/rus/01.04.2019
 caused_by:
   code: '125681'
   key: V1800017683
