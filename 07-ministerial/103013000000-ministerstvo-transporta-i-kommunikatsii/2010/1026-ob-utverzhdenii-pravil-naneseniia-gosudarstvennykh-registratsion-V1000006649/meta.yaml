@@ -32,12 +32,19 @@ versions:
   cause:
     code: '133346'
     key: V1900019058
+- date: 2019-08-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '133346'
+    key: V1900019058
 version_date:
-  kaz: 2019-07-16
-  rus: 2019-07-16
+  kaz: 2019-08-01
+  rus: 2019-08-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/55757/kaz/16.07.2019
-  rus: https://zan.gov.kz/client/#!/doc/55757/rus/16.07.2019
+  kaz: https://zan.gov.kz/client/#!/doc/55757/kaz/01.08.2019
+  rus: https://zan.gov.kz/client/#!/doc/55757/rus/01.08.2019
 caused_by:
   code: '133346'
   key: V1900019058
