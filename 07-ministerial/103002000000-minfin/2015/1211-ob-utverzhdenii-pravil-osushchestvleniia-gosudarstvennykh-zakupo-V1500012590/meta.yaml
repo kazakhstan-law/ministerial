@@ -86,12 +86,22 @@ versions:
   cause:
     code: '132167'
     key: V1900018797
+- date: 2019-09-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '132167'
+    key: V1900018797
+  also_caused_by:
+  - code: '134189'
+    key: V1900019265
 version_date:
-  kaz: 2019-07-01
-  rus: 2019-07-01
+  kaz: 2019-09-01
+  rus: 2019-09-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/97054/kaz/01.07.2019
-  rus: https://zan.gov.kz/client/#!/doc/97054/rus/01.07.2019
+  kaz: https://zan.gov.kz/client/#!/doc/97054/kaz/01.09.2019
+  rus: https://zan.gov.kz/client/#!/doc/97054/rus/01.09.2019
 caused_by:
   code: '132167'
   key: V1900018797
