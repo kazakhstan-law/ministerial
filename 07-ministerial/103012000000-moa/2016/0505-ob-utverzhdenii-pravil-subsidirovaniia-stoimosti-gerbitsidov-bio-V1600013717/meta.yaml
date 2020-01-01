@@ -38,12 +38,19 @@ versions:
   cause:
     code: '135352'
     key: V1900019480
+- date: 2020-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '135352'
+    key: V1900019480
 version_date:
-  kaz: 2019-10-10
-  rus: 2019-10-10
+  kaz: 2020-01-01
+  rus: 2020-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/102415/kaz/10.10.2019
-  rus: https://zan.gov.kz/client/#!/doc/102415/rus/10.10.2019
+  kaz: https://zan.gov.kz/client/#!/doc/102415/kaz/01.01.2020
+  rus: https://zan.gov.kz/client/#!/doc/102415/rus/01.01.2020
 caused_by:
   code: '135352'
   key: V1900019480
