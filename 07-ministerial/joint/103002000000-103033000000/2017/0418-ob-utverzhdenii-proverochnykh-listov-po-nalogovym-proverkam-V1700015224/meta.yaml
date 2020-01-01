@@ -24,12 +24,19 @@ versions:
   cause:
     code: '122397'
     key: V1800017132
+- date: 2020-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '122397'
+    key: V1800017132
 version_date:
-  kaz: 2018-06-01
-  rus: 2018-06-01
+  kaz: 2020-01-01
+  rus: 2020-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/112954/kaz/01.06.2018
-  rus: https://zan.gov.kz/client/#!/doc/112954/rus/01.06.2018
+  kaz: https://zan.gov.kz/client/#!/doc/112954/kaz/01.01.2020
+  rus: https://zan.gov.kz/client/#!/doc/112954/rus/01.01.2020
 caused_by:
   code: '122397'
   key: V1800017132
