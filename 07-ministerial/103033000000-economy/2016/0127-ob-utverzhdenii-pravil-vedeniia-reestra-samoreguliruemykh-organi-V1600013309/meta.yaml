@@ -19,9 +19,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2020-11-10
+  portal_date: 2020-10-20
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '147794'
+    key: V2000021507
 version_date:
-  kaz: 2016-01-27
-  rus: 2016-01-27
+  kaz: 2020-10-20
+  rus: 2020-10-20
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/100202/kaz/27.01.2016
-  rus: https://zan.gov.kz/client/#!/doc/100202/rus/27.01.2016
+  kaz: https://zan.gov.kz/client/#!/doc/100202/kaz/20.10.2020
+  rus: https://zan.gov.kz/client/#!/doc/100202/rus/20.10.2020
+caused_by:
+  code: '147794'
+  key: V2000021507
+  requisite: Приказ Министра национальной экономики Республики Казахстан от 20 октября 2020 года № 83. Зарегистрирован в Министерстве юстиции Республики Казахстан 26 октября 2020 года № 21507
+  title:
+    rus: О внесении изменений в некоторые приказы Министра национальной экономики Республики Казахстан
+    kaz: Қазақстан Республикасы Ұлттық экономика министрінің кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/147794/rus
