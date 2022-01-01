@@ -24,12 +24,19 @@ versions:
   cause:
     code: '156831'
     key: V2100023365
+- date: 2022-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '156831'
+    key: V2100023365
 version_date:
-  kaz: 2021-06-29
-  rus: 2021-06-29
+  kaz: 2022-01-01
+  rus: 2022-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/142638/kaz/29.06.2021
-  rus: https://zan.gov.kz/client/#!/doc/142638/rus/29.06.2021
+  kaz: https://zan.gov.kz/client/#!/doc/142638/kaz/01.01.2022
+  rus: https://zan.gov.kz/client/#!/doc/142638/rus/01.01.2022
 caused_by:
   code: '156831'
   key: V2100023365
