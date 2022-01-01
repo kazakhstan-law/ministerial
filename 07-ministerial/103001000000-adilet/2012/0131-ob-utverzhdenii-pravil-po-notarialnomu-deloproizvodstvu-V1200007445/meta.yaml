@@ -60,12 +60,19 @@ versions:
   cause:
     code: '158272'
     key: V2100024192
+- date: 2022-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '158272'
+    key: V2100024192
 version_date:
-  kaz: 2021-08-31
-  rus: 2021-08-31
+  kaz: 2022-01-01
+  rus: 2022-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/64049/kaz/31.08.2021
-  rus: https://zan.gov.kz/client/#!/doc/64049/rus/31.08.2021
+  kaz: https://zan.gov.kz/client/#!/doc/64049/kaz/01.01.2022
+  rus: https://zan.gov.kz/client/#!/doc/64049/rus/01.01.2022
 caused_by:
   code: '158272'
   key: V2100024192
