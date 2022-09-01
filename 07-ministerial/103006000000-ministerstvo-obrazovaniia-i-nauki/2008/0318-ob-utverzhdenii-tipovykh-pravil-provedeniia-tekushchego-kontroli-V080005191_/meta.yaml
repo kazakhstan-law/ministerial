@@ -227,12 +227,19 @@ versions:
   cause:
     code: '167620'
     key: V2200028016
+- date: 2022-09-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '167620'
+    key: V2200028016
 version_date:
-  kaz: 2022-05-12
-  rus: 2022-05-12
+  kaz: 2022-09-01
+  rus: 2022-09-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/39361/kaz/12.05.2022
-  rus: https://zan.gov.kz/client/#!/doc/39361/rus/12.05.2022
+  kaz: https://zan.gov.kz/client/#!/doc/39361/kaz/01.09.2022
+  rus: https://zan.gov.kz/client/#!/doc/39361/rus/01.09.2022
 caused_by:
   code: '167620'
   key: V2200028016
