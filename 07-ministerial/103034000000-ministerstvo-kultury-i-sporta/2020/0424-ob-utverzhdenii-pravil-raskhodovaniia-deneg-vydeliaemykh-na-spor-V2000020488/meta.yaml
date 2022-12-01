@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2022-12-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '174663'
+    key: V2200030911
 version_date:
-  kaz: 2020-04-24
-  rus: 2020-04-24
+  kaz: 2022-12-01
+  rus: 2022-12-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/142196/kaz/24.04.2020
-  rus: https://zan.gov.kz/client/#!/doc/142196/rus/24.04.2020
+  kaz: https://zan.gov.kz/client/#!/doc/142196/kaz/01.12.2022
+  rus: https://zan.gov.kz/client/#!/doc/142196/rus/01.12.2022
+caused_by:
+  code: '174663'
+  key: V2200030911
+  requisite: Приказ и.о. Министра культуры и спорта Республики Казахстан от 1 декабря 2022 года № 346. Зарегистрирован в Министерстве юстиции Республики Казахстан 2 декабря 2022 года № 30911
+  title:
+    rus: О внесении изменений в некоторые приказы в сферах культуры, физической культуры и спорта
+    kaz: Мәдениет, дене шынықтыру және спорт салаларындағы кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/174663/rus
