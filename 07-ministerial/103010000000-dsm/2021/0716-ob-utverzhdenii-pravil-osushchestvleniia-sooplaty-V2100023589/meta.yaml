@@ -24,12 +24,19 @@ versions:
   cause:
     code: '160059'
     key: V2100025063
+- date: 2022-12-31
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '160059'
+    key: V2100025063
 version_date:
-  kaz: 2021-11-05
-  rus: 2021-11-05
+  kaz: 2022-12-31
+  rus: 2022-12-31
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/157093/kaz/05.11.2021
-  rus: https://zan.gov.kz/client/#!/doc/157093/rus/05.11.2021
+  kaz: https://zan.gov.kz/client/#!/doc/157093/kaz/31.12.2022
+  rus: https://zan.gov.kz/client/#!/doc/157093/rus/31.12.2022
 caused_by:
   code: '160059'
   key: V2100025063
