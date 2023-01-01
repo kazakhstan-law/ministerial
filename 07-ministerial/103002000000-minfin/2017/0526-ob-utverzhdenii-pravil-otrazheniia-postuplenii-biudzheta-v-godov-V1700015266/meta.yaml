@@ -38,12 +38,19 @@ versions:
   cause:
     code: '175531'
     key: V2200031133
+- date: 2023-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '175531'
+    key: V2200031133
 version_date:
-  kaz: 2022-12-15
-  rus: 2022-12-15
+  kaz: 2023-01-01
+  rus: 2023-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/113087/kaz/15.12.2022
-  rus: https://zan.gov.kz/client/#!/doc/113087/rus/15.12.2022
+  kaz: https://zan.gov.kz/client/#!/doc/113087/kaz/01.01.2023
+  rus: https://zan.gov.kz/client/#!/doc/113087/rus/01.01.2023
 caused_by:
   code: '175531'
   key: V2200031133
