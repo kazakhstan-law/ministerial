@@ -52,12 +52,19 @@ versions:
   cause:
     code: '164804'
     key: V2200026921
+- date: 2023-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '164804'
+    key: V2200026921
 version_date:
-  kaz: 2022-02-23
-  rus: 2022-02-23
+  kaz: 2023-01-01
+  rus: 2023-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/131977/kaz/23.02.2022
-  rus: https://zan.gov.kz/client/#!/doc/131977/rus/23.02.2022
+  kaz: https://zan.gov.kz/client/#!/doc/131977/kaz/01.01.2023
+  rus: https://zan.gov.kz/client/#!/doc/131977/rus/01.01.2023
 caused_by:
   code: '164804'
   key: V2200026921
