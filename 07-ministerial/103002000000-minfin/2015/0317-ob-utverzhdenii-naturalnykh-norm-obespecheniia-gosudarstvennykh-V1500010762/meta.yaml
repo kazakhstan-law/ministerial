@@ -136,12 +136,19 @@ versions:
   cause:
     code: '176674'
     key: G22E0001338
+- date: 2023-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '176674'
+    key: G22E0001338
 version_date:
-  kaz: 2022-12-28
-  rus: 2022-12-28
+  kaz: 2023-01-01
+  rus: 2023-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/88798/kaz/28.12.2022
-  rus: https://zan.gov.kz/client/#!/doc/88798/rus/28.12.2022
+  kaz: https://zan.gov.kz/client/#!/doc/88798/kaz/01.01.2023
+  rus: https://zan.gov.kz/client/#!/doc/88798/rus/01.01.2023
 caused_by:
   code: '176674'
   key: G22E0001338
