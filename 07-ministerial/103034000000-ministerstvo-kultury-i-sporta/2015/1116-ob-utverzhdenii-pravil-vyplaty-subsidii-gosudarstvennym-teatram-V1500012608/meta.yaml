@@ -101,12 +101,19 @@ versions:
   cause:
     code: '176190'
     key: V2200031290
+- date: 2023-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '176190'
+    key: V2200031290
 version_date:
-  kaz: 2022-12-27
-  rus: 2022-12-27
+  kaz: 2023-01-01
+  rus: 2023-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/97456/kaz/27.12.2022
-  rus: https://zan.gov.kz/client/#!/doc/97456/rus/27.12.2022
+  kaz: https://zan.gov.kz/client/#!/doc/97456/kaz/01.01.2023
+  rus: https://zan.gov.kz/client/#!/doc/97456/rus/01.01.2023
 caused_by:
   code: '176190'
   key: V2200031290
