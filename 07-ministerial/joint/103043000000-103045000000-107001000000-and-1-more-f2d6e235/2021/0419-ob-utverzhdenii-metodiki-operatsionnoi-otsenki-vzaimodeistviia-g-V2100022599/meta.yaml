@@ -41,12 +41,19 @@ versions:
   cause:
     code: '179332'
     key: V2300032170
+- date: 2023-06-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '179332'
+    key: V2300032170
 version_date:
-  kaz: 2023-03-29
-  rus: 2023-03-29
+  kaz: 2023-06-01
+  rus: 2023-06-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/155151/kaz/29.03.2023
-  rus: https://zan.gov.kz/client/#!/doc/155151/rus/29.03.2023
+  kaz: https://zan.gov.kz/client/#!/doc/155151/kaz/01.06.2023
+  rus: https://zan.gov.kz/client/#!/doc/155151/rus/01.06.2023
 caused_by:
   code: '179332'
   key: V2300032170
