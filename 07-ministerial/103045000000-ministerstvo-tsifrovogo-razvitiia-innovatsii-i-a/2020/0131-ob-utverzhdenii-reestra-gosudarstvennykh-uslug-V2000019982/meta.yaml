@@ -107,12 +107,19 @@ versions:
   cause:
     code: '182815'
     key: V2300032754
+- date: 2023-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '182815'
+    key: V2300032754
 version_date:
-  kaz: 2023-06-09
-  rus: 2023-06-09
+  kaz: 2023-07-01
+  rus: 2023-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/139579/kaz/09.06.2023
-  rus: https://zan.gov.kz/client/#!/doc/139579/rus/09.06.2023
+  kaz: https://zan.gov.kz/client/#!/doc/139579/kaz/01.07.2023
+  rus: https://zan.gov.kz/client/#!/doc/139579/rus/01.07.2023
 caused_by:
   code: '182815'
   key: V2300032754
