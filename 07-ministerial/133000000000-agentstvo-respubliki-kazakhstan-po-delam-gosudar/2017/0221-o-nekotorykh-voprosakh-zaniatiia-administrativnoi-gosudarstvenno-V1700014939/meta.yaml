@@ -121,12 +121,19 @@ versions:
   cause:
     code: '178857'
     key: V2300031965
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '178857'
+    key: V2300031965
 version_date:
-  kaz: 2023-02-27
-  rus: 2023-02-27
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/111187/kaz/27.02.2023
-  rus: https://zan.gov.kz/client/#!/doc/111187/rus/27.02.2023
+  kaz: https://zan.gov.kz/client/#!/doc/111187/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/111187/rus/01.01.2024
 caused_by:
   code: '178857'
   key: V2300031965
