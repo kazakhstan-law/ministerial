@@ -59,12 +59,19 @@ versions:
   cause:
     code: '187809'
     key: V2300033599
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '187809'
+    key: V2300033599
 version_date:
-  kaz: 2023-10-31
-  rus: 2023-10-31
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/158068/kaz/31.10.2023
-  rus: https://zan.gov.kz/client/#!/doc/158068/rus/31.10.2023
+  kaz: https://zan.gov.kz/client/#!/doc/158068/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/158068/rus/01.01.2024
 caused_by:
   code: '187809'
   key: V2300033599
