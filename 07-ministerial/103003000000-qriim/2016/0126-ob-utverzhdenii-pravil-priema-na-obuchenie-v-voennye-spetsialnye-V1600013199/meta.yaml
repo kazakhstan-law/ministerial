@@ -66,12 +66,19 @@ versions:
   cause:
     code: '186693'
     key: V2300033484
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '186693'
+    key: V2300033484
 version_date:
-  kaz: 2023-09-28
-  rus: 2023-09-28
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/99465/kaz/28.09.2023
-  rus: https://zan.gov.kz/client/#!/doc/99465/rus/28.09.2023
+  kaz: https://zan.gov.kz/client/#!/doc/99465/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/99465/rus/01.01.2024
 caused_by:
   code: '186693'
   key: V2300033484
