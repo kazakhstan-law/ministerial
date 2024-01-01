@@ -19,12 +19,19 @@ versions:
   cause:
     code: '183404'
     key: V2300032927
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '183404'
+    key: V2300032927
 version_date:
-  kaz: 2023-06-29
-  rus: 2023-06-29
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/183404/kaz/29.06.2023
-  rus: https://zan.gov.kz/client/#!/doc/183404/rus/29.06.2023
+  kaz: https://zan.gov.kz/client/#!/doc/183404/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/183404/rus/01.01.2024
 caused_by:
   code: '183404'
   key: V2300032927
