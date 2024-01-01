@@ -24,12 +24,19 @@ versions:
   cause:
     code: '180367'
     key: V2300032376
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '180367'
+    key: V2300032376
 version_date:
-  kaz: 2023-04-26
-  rus: 2023-04-26
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/174733/kaz/26.04.2023
-  rus: https://zan.gov.kz/client/#!/doc/174733/rus/26.04.2023
+  kaz: https://zan.gov.kz/client/#!/doc/174733/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/174733/rus/01.01.2024
 caused_by:
   code: '180367'
   key: V2300032376
