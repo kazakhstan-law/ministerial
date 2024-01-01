@@ -24,12 +24,19 @@ versions:
   cause:
     code: '190716'
     key: V2300033803
+- date: 2024-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '190716'
+    key: V2300033803
 version_date:
-  kaz: 2023-12-25
-  rus: 2023-12-25
+  kaz: 2024-01-01
+  rus: 2024-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/180494/kaz/25.12.2023
-  rus: https://zan.gov.kz/client/#!/doc/180494/rus/25.12.2023
+  kaz: https://zan.gov.kz/client/#!/doc/180494/kaz/01.01.2024
+  rus: https://zan.gov.kz/client/#!/doc/180494/rus/01.01.2024
 caused_by:
   code: '190716'
   key: V2300033803
