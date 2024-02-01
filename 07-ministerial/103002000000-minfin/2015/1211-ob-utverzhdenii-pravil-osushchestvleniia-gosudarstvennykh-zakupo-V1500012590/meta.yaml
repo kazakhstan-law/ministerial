@@ -334,12 +334,19 @@ versions:
   cause:
     code: '189687'
     key: V2300033740
+- date: 2024-02-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '189687'
+    key: V2300033740
 version_date:
-  kaz: 2023-12-20
-  rus: 2023-12-20
+  kaz: 2024-02-01
+  rus: 2024-02-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/97054/kaz/20.12.2023
-  rus: https://zan.gov.kz/client/#!/doc/97054/rus/20.12.2023
+  kaz: https://zan.gov.kz/client/#!/doc/97054/kaz/01.02.2024
+  rus: https://zan.gov.kz/client/#!/doc/97054/rus/01.02.2024
 caused_by:
   code: '189687'
   key: V2300033740
