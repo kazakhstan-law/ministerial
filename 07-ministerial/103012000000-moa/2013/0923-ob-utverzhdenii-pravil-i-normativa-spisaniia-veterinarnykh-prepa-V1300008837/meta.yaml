@@ -32,12 +32,19 @@ versions:
   cause:
     code: '182873'
     key: V2300032769
+- date: 2024-03-13
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '182873'
+    key: V2300032769
 version_date:
-  kaz: 2023-06-08
-  rus: 2023-06-08
+  kaz: 2024-03-13
+  rus: 2024-03-13
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/75228/kaz/08.06.2023
-  rus: https://zan.gov.kz/client/#!/doc/75228/rus/08.06.2023
+  kaz: https://zan.gov.kz/client/#!/doc/75228/kaz/13.03.2024
+  rus: https://zan.gov.kz/client/#!/doc/75228/rus/13.03.2024
 caused_by:
   code: '182873'
   key: V2300032769
