@@ -500,12 +500,19 @@ versions:
   cause:
     code: '195863'
     key: V2400034273
+- date: 2024-04-30
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '195863'
+    key: V2400034273
 version_date:
-  kaz: 2024-04-18
-  rus: 2024-04-18
+  kaz: 2024-04-30
+  rus: 2024-04-30
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/85928/kaz/18.04.2024
-  rus: https://zan.gov.kz/client/#!/doc/85928/rus/18.04.2024
+  kaz: https://zan.gov.kz/client/#!/doc/85928/kaz/30.04.2024
+  rus: https://zan.gov.kz/client/#!/doc/85928/rus/30.04.2024
 caused_by:
   code: '195863'
   key: V2400034273
