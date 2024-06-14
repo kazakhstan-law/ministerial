@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2024-06-14
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '197695'
+    key: V2400034502
 version_date:
-  kaz: 2023-06-02
-  rus: 2023-06-02
+  kaz: 2024-06-14
+  rus: 2024-06-14
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/182506/kaz/02.06.2023
-  rus: https://zan.gov.kz/client/#!/doc/182506/rus/02.06.2023
+  kaz: https://zan.gov.kz/client/#!/doc/182506/kaz/14.06.2024
+  rus: https://zan.gov.kz/client/#!/doc/182506/rus/14.06.2024
+caused_by:
+  code: '197695'
+  key: V2400034502
+  requisite: Приказ Министра труда и социальной защиты населения Республики Казахстан от 14 июня 2024 года № 193. Зарегистрирован в Министерстве юстиции Республики Казахстан 15 июня 2024 года № 34502
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/197695/rus
