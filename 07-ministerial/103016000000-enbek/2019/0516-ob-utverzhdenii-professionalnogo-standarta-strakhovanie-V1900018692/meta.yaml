@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/131672/kaz/16.05.2019
   rus: https://zan.gov.kz/client/#!/doc/131672/rus/16.05.2019
+repealed_on: 2025-01-16
+repealed_by:
+  code: '205264'
+  key: G24G0000508
+  requisite: Приказ Министра труда и социальной защиты населения Республики Казахстан от 30 декабря 2024 года № 508
+  title:
+    rus: Об утверждении профессионального стандарта «Страхование»
+    kaz: «Сақтандыру» кәсіптік стандартын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/205264/rus
