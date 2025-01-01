@@ -142,12 +142,19 @@ versions:
   cause:
     code: '202238'
     key: V2400035326
+- date: 2025-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '202238'
+    key: V2400035326
 version_date:
-  kaz: 2024-11-01
-  rus: 2024-11-01
+  kaz: 2025-01-01
+  rus: 2025-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/111187/kaz/01.11.2024
-  rus: https://zan.gov.kz/client/#!/doc/111187/rus/01.11.2024
+  kaz: https://zan.gov.kz/client/#!/doc/111187/kaz/01.01.2025
+  rus: https://zan.gov.kz/client/#!/doc/111187/rus/01.01.2025
 caused_by:
   code: '202238'
   key: V2400035326
