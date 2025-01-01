@@ -80,12 +80,19 @@ versions:
   cause:
     code: '200491'
     key: G24F0000298
+- date: 2025-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '200491'
+    key: G24F0000298
 version_date:
-  kaz: 2024-09-04
-  rus: 2024-09-04
+  kaz: 2025-01-01
+  rus: 2025-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/112577/kaz/04.09.2024
-  rus: https://zan.gov.kz/client/#!/doc/112577/rus/04.09.2024
+  kaz: https://zan.gov.kz/client/#!/doc/112577/kaz/01.01.2025
+  rus: https://zan.gov.kz/client/#!/doc/112577/rus/01.01.2025
 caused_by:
   code: '200491'
   key: G24F0000298
