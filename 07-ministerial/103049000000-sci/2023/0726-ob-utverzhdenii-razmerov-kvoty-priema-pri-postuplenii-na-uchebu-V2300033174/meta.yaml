@@ -23,12 +23,19 @@ versions:
   cause:
     code: '199330'
     key: V2400034847
+- date: 2025-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '199330'
+    key: V2400034847
 version_date:
-  kaz: 2024-07-31
-  rus: 2024-07-31
+  kaz: 2025-01-01
+  rus: 2025-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/184398/kaz/31.07.2024
-  rus: https://zan.gov.kz/client/#!/doc/184398/rus/31.07.2024
+  kaz: https://zan.gov.kz/client/#!/doc/184398/kaz/01.01.2025
+  rus: https://zan.gov.kz/client/#!/doc/184398/rus/01.01.2025
 caused_by:
   code: '199330'
   key: V2400034847
