@@ -73,12 +73,19 @@ versions:
   cause:
     code: '204076'
     key: V2400035474
+- date: 2025-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '204076'
+    key: V2400035474
 version_date:
-  kaz: 2024-12-11
-  rus: 2024-12-11
+  kaz: 2025-01-01
+  rus: 2025-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/88384/kaz/11.12.2024
-  rus: https://zan.gov.kz/client/#!/doc/88384/rus/11.12.2024
+  kaz: https://zan.gov.kz/client/#!/doc/88384/kaz/01.01.2025
+  rus: https://zan.gov.kz/client/#!/doc/88384/rus/01.01.2025
 caused_by:
   code: '204076'
   key: V2400035474
