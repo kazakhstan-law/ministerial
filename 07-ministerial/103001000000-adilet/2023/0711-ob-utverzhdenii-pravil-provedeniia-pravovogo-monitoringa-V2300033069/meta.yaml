@@ -31,12 +31,19 @@ versions:
   cause:
     code: '205367'
     key: V2400035616
+- date: 2025-01-15
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '205367'
+    key: V2400035616
 version_date:
-  kaz: 2024-12-31
-  rus: 2024-12-31
+  kaz: 2025-01-15
+  rus: 2025-01-15
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/183888/kaz/31.12.2024
-  rus: https://zan.gov.kz/client/#!/doc/183888/rus/31.12.2024
+  kaz: https://zan.gov.kz/client/#!/doc/183888/kaz/15.01.2025
+  rus: https://zan.gov.kz/client/#!/doc/183888/rus/15.01.2025
 caused_by:
   code: '205367'
   key: V2400035616
