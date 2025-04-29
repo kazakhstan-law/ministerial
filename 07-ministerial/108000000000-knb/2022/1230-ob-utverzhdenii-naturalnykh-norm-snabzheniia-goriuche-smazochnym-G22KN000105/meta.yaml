@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2025-04-29
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '209904'
+    key: G25KN000032
 version_date:
-  kaz: 2022-12-30
-  rus: 2022-12-30
+  kaz: 2025-04-29
+  rus: 2025-04-29
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/177463/kaz/30.12.2022
-  rus: https://zan.gov.kz/client/#!/doc/177463/rus/30.12.2022
+  kaz: https://zan.gov.kz/client/#!/doc/177463/kaz/29.04.2025
+  rus: https://zan.gov.kz/client/#!/doc/177463/rus/29.04.2025
+caused_by:
+  code: '209904'
+  key: G25KN000032
+  requisite: Приказ Председателя Комитета национальной безопасности Республики Казахстан от 29 апреля 2025 года № 32/ДСП
+  title:
+    rus: О внесении изменений в некоторые приказы Председателя Комитета национальной безопасности
+    kaz: Қазақстан Республикасы Ұлттық қауіпсіздік комитеті Төрағасының кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/209904/rus
