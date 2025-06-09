@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2025-06-09
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '211141'
+    key: V2500036235
 version_date:
-  kaz: 2020-04-01
-  rus: 2020-04-01
+  kaz: 2025-06-09
+  rus: 2025-06-09
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/141153/kaz/01.04.2020
-  rus: https://zan.gov.kz/client/#!/doc/141153/rus/01.04.2020
+  kaz: https://zan.gov.kz/client/#!/doc/141153/kaz/09.06.2025
+  rus: https://zan.gov.kz/client/#!/doc/141153/rus/09.06.2025
+caused_by:
+  code: '211141'
+  key: V2500036235
+  requisite: Приказ Министра финансов Республики Казахстан от 9 июня 2025 года № 289. Зарегистрирован в Министерстве юстиции Республики Казахстан 10 июня 2025 года № 36235
+  title:
+    rus: О внесении изменений в некоторые приказы Министерства финансов Республики Казахстан
+    kaz: Қазақстан Республикасы Қаржы министрлігінің кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/211141/rus
