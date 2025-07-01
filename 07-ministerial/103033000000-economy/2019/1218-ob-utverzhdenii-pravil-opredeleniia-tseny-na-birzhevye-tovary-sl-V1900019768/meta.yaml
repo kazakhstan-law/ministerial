@@ -24,12 +24,19 @@ versions:
   cause:
     code: '207226'
     key: V2500035738
+- date: 2025-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '207226'
+    key: V2500035738
 version_date:
-  kaz: 2025-02-18
-  rus: 2025-02-18
+  kaz: 2025-07-01
+  rus: 2025-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/137535/kaz/18.02.2025
-  rus: https://zan.gov.kz/client/#!/doc/137535/rus/18.02.2025
+  kaz: https://zan.gov.kz/client/#!/doc/137535/kaz/01.07.2025
+  rus: https://zan.gov.kz/client/#!/doc/137535/rus/01.07.2025
 caused_by:
   code: '207226'
   key: V2500035738
