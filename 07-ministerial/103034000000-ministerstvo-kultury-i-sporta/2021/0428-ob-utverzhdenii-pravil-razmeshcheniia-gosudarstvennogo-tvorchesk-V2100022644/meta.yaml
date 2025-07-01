@@ -59,12 +59,19 @@ versions:
   cause:
     code: '209192'
     key: V2500035989
+- date: 2025-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '209192'
+    key: V2500035989
 version_date:
-  kaz: 2025-06-21
-  rus: 2025-06-21
+  kaz: 2025-07-01
+  rus: 2025-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/155371/kaz/21.06.2025
-  rus: https://zan.gov.kz/client/#!/doc/155371/rus/21.06.2025
+  kaz: https://zan.gov.kz/client/#!/doc/155371/kaz/01.07.2025
+  rus: https://zan.gov.kz/client/#!/doc/155371/rus/01.07.2025
 caused_by:
   code: '209192'
   key: V2500035989
