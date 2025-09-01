@@ -58,12 +58,19 @@ versions:
   cause:
     code: '206786'
     key: V2500035674
+- date: 2025-09-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '206786'
+    key: V2500035674
 version_date:
-  kaz: 2025-01-23
-  rus: 2025-01-23
+  kaz: 2025-09-01
+  rus: 2025-09-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/183296/kaz/23.01.2025
-  rus: https://zan.gov.kz/client/#!/doc/183296/rus/23.01.2025
+  kaz: https://zan.gov.kz/client/#!/doc/183296/kaz/01.09.2025
+  rus: https://zan.gov.kz/client/#!/doc/183296/rus/01.09.2025
 caused_by:
   code: '206786'
   key: V2500035674
