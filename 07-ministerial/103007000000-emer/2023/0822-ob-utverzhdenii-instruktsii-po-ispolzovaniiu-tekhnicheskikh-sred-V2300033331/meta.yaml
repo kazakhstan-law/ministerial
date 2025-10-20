@@ -17,9 +17,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2025-10-20
+  portal_date: 2025-10-02
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '215183'
+    key: V2500037056
 version_date:
-  kaz: 2023-08-22
-  rus: 2023-08-22
+  kaz: 2025-10-02
+  rus: 2025-10-02
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/185465/kaz/22.08.2023
-  rus: https://zan.gov.kz/client/#!/doc/185465/rus/22.08.2023
+  kaz: https://zan.gov.kz/client/#!/doc/185465/kaz/02.10.2025
+  rus: https://zan.gov.kz/client/#!/doc/185465/rus/02.10.2025
+caused_by:
+  code: '215183'
+  key: V2500037056
+  requisite: Приказ Министра по чрезвычайным ситуациям Республики Казахстан от 2 октября 2025 года № 434. Зарегистрирован в Министерстве юстиции Республики Казахстан 3 октября 2025 года № 37056
+  title:
+    rus: О внесении изменений и дополнения в некоторые приказы в области промышленной безопасности
+    kaz: Өнеркәсіптік қауіпсіздік саласындағы кейбір бұйрықтарға өзгерістер мен толықтыру енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/215183/rus
