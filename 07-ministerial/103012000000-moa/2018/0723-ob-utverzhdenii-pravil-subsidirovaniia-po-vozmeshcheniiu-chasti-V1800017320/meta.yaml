@@ -131,12 +131,19 @@ versions:
   cause:
     code: '215655'
     key: V2500037135
+- date: 2026-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '215655'
+    key: V2500037135
 version_date:
-  kaz: 2025-10-14
-  rus: 2025-10-14
+  kaz: 2026-01-01
+  rus: 2026-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/124367/kaz/14.10.2025
-  rus: https://zan.gov.kz/client/#!/doc/124367/rus/14.10.2025
+  kaz: https://zan.gov.kz/client/#!/doc/124367/kaz/01.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/124367/rus/01.01.2026
 caused_by:
   code: '215655'
   key: V2500037135
