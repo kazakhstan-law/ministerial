@@ -39,12 +39,19 @@ versions:
   cause:
     code: '215254'
     key: V2500037058
+- date: 2026-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '215254'
+    key: V2500037058
 version_date:
-  kaz: 2025-09-29
-  rus: 2025-09-29
+  kaz: 2026-01-01
+  rus: 2026-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/183512/kaz/29.09.2025
-  rus: https://zan.gov.kz/client/#!/doc/183512/rus/29.09.2025
+  kaz: https://zan.gov.kz/client/#!/doc/183512/kaz/01.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/183512/rus/01.01.2026
 caused_by:
   code: '215254'
   key: V2500037058
