@@ -74,12 +74,19 @@ versions:
   cause:
     code: '218205'
     key: V2500037540
+- date: 2026-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '218205'
+    key: V2500037540
 version_date:
-  kaz: 2025-12-05
-  rus: 2025-12-05
+  kaz: 2026-01-01
+  rus: 2026-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/112744/kaz/05.12.2025
-  rus: https://zan.gov.kz/client/#!/doc/112744/rus/05.12.2025
+  kaz: https://zan.gov.kz/client/#!/doc/112744/kaz/01.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/112744/rus/01.01.2026
 caused_by:
   code: '218205'
   key: V2500037540
