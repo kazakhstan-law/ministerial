@@ -53,12 +53,19 @@ versions:
   cause:
     code: '215183'
     key: V2500037056
+- date: 2026-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '215183'
+    key: V2500037056
 version_date:
-  kaz: 2025-10-02
-  rus: 2025-10-02
+  kaz: 2026-01-01
+  rus: 2026-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/87028/kaz/02.10.2025
-  rus: https://zan.gov.kz/client/#!/doc/87028/rus/02.10.2025
+  kaz: https://zan.gov.kz/client/#!/doc/87028/kaz/01.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/87028/rus/01.01.2026
 caused_by:
   code: '215183'
   key: V2500037056
