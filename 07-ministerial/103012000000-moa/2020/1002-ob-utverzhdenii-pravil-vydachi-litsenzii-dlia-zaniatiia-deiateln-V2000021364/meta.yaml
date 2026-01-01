@@ -45,12 +45,19 @@ versions:
   cause:
     code: '214561'
     key: V2500036898
+- date: 2026-01-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '214561'
+    key: V2500036898
 version_date:
-  kaz: 2025-11-25
-  rus: 2025-11-25
+  kaz: 2026-01-01
+  rus: 2026-01-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/147056/kaz/25.11.2025
-  rus: https://zan.gov.kz/client/#!/doc/147056/rus/25.11.2025
+  kaz: https://zan.gov.kz/client/#!/doc/147056/kaz/01.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/147056/rus/01.01.2026
 caused_by:
   code: '214561'
   key: V2500036898
