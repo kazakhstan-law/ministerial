@@ -25,12 +25,19 @@ versions:
   cause:
     code: '216614'
     key: V2500037362
+- date: 2026-01-19
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '216614'
+    key: V2500037362
 version_date:
-  kaz: 2025-11-03
-  rus: 2025-11-03
+  kaz: 2026-01-19
+  rus: 2026-01-19
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/147524/kaz/03.11.2025
-  rus: https://zan.gov.kz/client/#!/doc/147524/rus/03.11.2025
+  kaz: https://zan.gov.kz/client/#!/doc/147524/kaz/19.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/147524/rus/19.01.2026
 caused_by:
   code: '216614'
   key: V2500037362
