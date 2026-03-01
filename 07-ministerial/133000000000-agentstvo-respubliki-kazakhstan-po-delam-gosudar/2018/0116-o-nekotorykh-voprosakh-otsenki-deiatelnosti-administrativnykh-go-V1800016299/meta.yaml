@@ -95,12 +95,19 @@ versions:
   cause:
     code: '212974'
     key: V2500036550
+- date: 2026-03-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '212974'
+    key: V2500036550
 version_date:
-  kaz: 2025-09-01
-  rus: 2025-09-01
+  kaz: 2026-03-01
+  rus: 2026-03-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/118660/kaz/01.09.2025
-  rus: https://zan.gov.kz/client/#!/doc/118660/rus/01.09.2025
+  kaz: https://zan.gov.kz/client/#!/doc/118660/kaz/01.03.2026
+  rus: https://zan.gov.kz/client/#!/doc/118660/rus/01.03.2026
 caused_by:
   code: '212974'
   key: V2500036550
