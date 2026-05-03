@@ -45,12 +45,19 @@ versions:
   cause:
     code: '222574'
     key: V2600038053
+- date: 2026-05-03
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '222574'
+    key: V2600038053
 version_date:
-  kaz: 2026-02-25
-  rus: 2026-02-25
+  kaz: 2026-05-03
+  rus: 2026-05-03
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/123050/kaz/25.02.2026
-  rus: https://zan.gov.kz/client/#!/doc/123050/rus/25.02.2026
+  kaz: https://zan.gov.kz/client/#!/doc/123050/kaz/03.05.2026
+  rus: https://zan.gov.kz/client/#!/doc/123050/rus/03.05.2026
 caused_by:
   code: '222574'
   key: V2600038053
