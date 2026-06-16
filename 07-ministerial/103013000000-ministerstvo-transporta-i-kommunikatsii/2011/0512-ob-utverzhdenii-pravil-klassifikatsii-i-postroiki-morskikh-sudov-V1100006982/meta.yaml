@@ -46,17 +46,25 @@ versions:
   cause:
     code: '212479'
     key: V2500036461
+- date: 2026-06-16
+  portal_date: 2026-06-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225974'
+    key: V2600038883
 version_date:
-  kaz: 2025-07-16
-  rus: 2025-07-16
+  kaz: 2026-06-01
+  rus: 2026-06-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/59712/kaz/16.07.2025
-  rus: https://zan.gov.kz/client/#!/doc/59712/rus/16.07.2025
+  kaz: https://zan.gov.kz/client/#!/doc/59712/kaz/01.06.2026
+  rus: https://zan.gov.kz/client/#!/doc/59712/rus/01.06.2026
 caused_by:
-  code: '212479'
-  key: V2500036461
-  requisite: Приказ Министра транспорта Республики Казахстан от 16 июля 2025 года № 218. Зарегистрирован в Министерстве юстиции Республики Казахстан 17 июля 2025 года № 36461
+  code: '225974'
+  key: V2600038883
+  requisite: Приказ Министра транспорта Республики Казахстан от 1 июня 2026 года № 129. Зарегистрирован в Министерстве юстиции Республики Казахстан 2 июня 2026 года № 38883
   title:
     rus: О внесении изменений и дополнений в некоторые приказы
     kaz: Кейбір бұйрықтарға өзгерістер мен толықтырулар енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/212479/rus
+  link: https://zan.gov.kz/client/#!/doc/225974/rus
