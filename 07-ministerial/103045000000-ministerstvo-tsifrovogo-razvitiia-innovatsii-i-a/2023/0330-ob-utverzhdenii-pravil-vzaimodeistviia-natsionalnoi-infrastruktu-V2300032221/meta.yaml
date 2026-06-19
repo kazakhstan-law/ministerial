@@ -18,9 +18,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-06-19
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232142'
+    key: V2600039010
 version_date:
-  kaz: 2023-03-30
-  rus: 2023-03-30
+  kaz: 2026-06-19
+  rus: 2026-06-19
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/179000/kaz/30.03.2023
-  rus: https://zan.gov.kz/client/#!/doc/179000/rus/30.03.2023
+  kaz: https://zan.gov.kz/client/#!/doc/179000/kaz/19.06.2026
+  rus: https://zan.gov.kz/client/#!/doc/179000/rus/19.06.2026
+caused_by:
+  code: '232142'
+  key: V2600039010
+  requisite: Приказ Заместителя Премьер-Министра – Министра искусственного интеллекта и цифрового развития Республики Казахстан от 19 июня 2026 года № 330/НҚ. Зарегистрирован в Министерстве юстиции Республики Казахстан 19 июня 2026 года № 39010
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/232142/rus
