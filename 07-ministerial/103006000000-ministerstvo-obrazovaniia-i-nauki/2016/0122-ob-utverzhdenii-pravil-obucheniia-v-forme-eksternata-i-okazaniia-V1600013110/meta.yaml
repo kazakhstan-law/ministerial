@@ -66,17 +66,24 @@ versions:
   cause:
     code: '209193'
     key: V2500035990
+- date: 2026-06-26
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227151'
+    key: V2600039135
 version_date:
-  kaz: 2025-04-15
-  rus: 2025-04-15
+  kaz: 2026-06-26
+  rus: 2026-06-26
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/99186/kaz/15.04.2025
-  rus: https://zan.gov.kz/client/#!/doc/99186/rus/15.04.2025
+  kaz: https://zan.gov.kz/client/#!/doc/99186/kaz/26.06.2026
+  rus: https://zan.gov.kz/client/#!/doc/99186/rus/26.06.2026
 caused_by:
-  code: '209193'
-  key: V2500035990
-  requisite: Приказ Министра просвещения Республики Казахстан от 15 апреля 2025 года № 74. Зарегистрирован в Министерстве юстиции Республики Казахстан 16 апреля 2025 года № 35990
+  code: '227151'
+  key: V2600039135
+  requisite: Приказ и.о. Министра просвещения Республики Казахстан от 26 июня 2026 года № 182-НҚ. Зарегистрирован в Министерстве юстиции Республики Казахстан 29 июня 2026 года № 39135
   title:
     rus: О внесении изменений в некоторые приказы
     kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/209193/rus
+  link: https://zan.gov.kz/client/#!/doc/227151/rus
