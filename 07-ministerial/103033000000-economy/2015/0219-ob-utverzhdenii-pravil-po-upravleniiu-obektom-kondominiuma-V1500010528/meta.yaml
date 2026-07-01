@@ -68,12 +68,19 @@ versions:
   cause:
     code: '222827'
     key: V2600038099
+- date: 2026-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '222827'
+    key: V2600038099
 version_date:
-  kaz: 2026-03-04
-  rus: 2026-03-04
+  kaz: 2026-07-01
+  rus: 2026-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/88872/kaz/04.03.2026
-  rus: https://zan.gov.kz/client/#!/doc/88872/rus/04.03.2026
+  kaz: https://zan.gov.kz/client/#!/doc/88872/kaz/01.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/88872/rus/01.07.2026
 caused_by:
   code: '222827'
   key: V2600038099
