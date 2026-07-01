@@ -54,12 +54,19 @@ versions:
   cause:
     code: '225388'
     key: V2600038752
+- date: 2026-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225388'
+    key: V2600038752
 version_date:
-  kaz: 2026-05-18
-  rus: 2026-05-18
+  kaz: 2026-07-01
+  rus: 2026-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/106706/kaz/18.05.2026
-  rus: https://zan.gov.kz/client/#!/doc/106706/rus/18.05.2026
+  kaz: https://zan.gov.kz/client/#!/doc/106706/kaz/01.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/106706/rus/01.07.2026
 caused_by:
   code: '225388'
   key: V2600038752
