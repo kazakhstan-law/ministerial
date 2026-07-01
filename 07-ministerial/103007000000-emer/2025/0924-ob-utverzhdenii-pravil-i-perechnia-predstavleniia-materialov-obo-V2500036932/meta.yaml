@@ -19,9 +19,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-07-01
+  portal_date: 2026-06-24
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '226955'
+    key: V2600039088
 version_date:
-  kaz: 2025-09-24
-  rus: 2025-09-24
+  kaz: 2026-06-24
+  rus: 2026-06-24
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/214689/kaz/24.09.2025
-  rus: https://zan.gov.kz/client/#!/doc/214689/rus/24.09.2025
+  kaz: https://zan.gov.kz/client/#!/doc/214689/kaz/24.06.2026
+  rus: https://zan.gov.kz/client/#!/doc/214689/rus/24.06.2026
+caused_by:
+  code: '226955'
+  key: V2600039088
+  requisite: Приказ Министра по чрезвычайным ситуациям Республики Казахстан от 24 июня 2026 года № 242. Зарегистрирован в Министерстве юстиции Республики Казахстан 25 июня 2026 года № 39088
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/226955/rus
