@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227049'
+    key: V2600039121
 version_date:
-  kaz: 2021-05-25
-  rus: 2021-05-25
+  kaz: 2026-07-01
+  rus: 2026-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/156170/kaz/25.05.2021
-  rus: https://zan.gov.kz/client/#!/doc/156170/rus/25.05.2021
+  kaz: https://zan.gov.kz/client/#!/doc/156170/kaz/01.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/156170/rus/01.07.2026
+caused_by:
+  code: '227049'
+  key: V2600039121
+  requisite: Приказ Заместителя Премьер-Министра – Министра национальной экономики Республики Казахстан от 26 июня 2026 года № 88. Зарегистрирован в Министерстве юстиции Республики Казахстан 29 июня 2026 года № 39121
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/227049/rus
