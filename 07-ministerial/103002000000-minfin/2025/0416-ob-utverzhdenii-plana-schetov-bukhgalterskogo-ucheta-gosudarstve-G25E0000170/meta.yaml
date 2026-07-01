@@ -48,12 +48,19 @@ versions:
   cause:
     code: '226217'
     key: G26E0000376
+- date: 2026-07-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '226217'
+    key: G26E0000376
 version_date:
-  kaz: 2026-06-08
-  rus: 2026-06-08
+  kaz: 2026-07-01
+  rus: 2026-07-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/209210/kaz/08.06.2026
-  rus: https://zan.gov.kz/client/#!/doc/209210/rus/08.06.2026
+  kaz: https://zan.gov.kz/client/#!/doc/209210/kaz/01.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/209210/rus/01.07.2026
 caused_by:
   code: '226217'
   key: G26E0000376
