@@ -18,9 +18,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-07-09
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227723'
+    key: G26W0000111
 version_date:
-  kaz: 2025-11-07
-  rus: 2025-11-07
+  kaz: 2026-07-09
+  rus: 2026-07-09
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/216843/kaz/07.11.2025
-  rus: https://zan.gov.kz/client/#!/doc/216843/rus/07.11.2025
+  kaz: https://zan.gov.kz/client/#!/doc/216843/kaz/09.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/216843/rus/09.07.2026
+caused_by:
+  code: '227723'
+  key: G26W0000111
+  requisite: Приказ Генерального Прокурора Республики Казахстан от 9 июля 2026 года № 111
+  title:
+    rus: О внесении изменений в некоторые приказы Генерального Прокурора Республики Казахстан
+    kaz: Қазақстан Республикасы Бас Прокурорының кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/227723/rus
