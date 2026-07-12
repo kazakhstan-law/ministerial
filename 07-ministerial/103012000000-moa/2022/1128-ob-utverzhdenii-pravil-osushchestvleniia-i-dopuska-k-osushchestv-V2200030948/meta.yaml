@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225342'
+    key: V2600038731
 version_date:
-  kaz: 2022-11-28
-  rus: 2022-11-28
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/174789/kaz/28.11.2022
-  rus: https://zan.gov.kz/client/#!/doc/174789/rus/28.11.2022
+  kaz: https://zan.gov.kz/client/#!/doc/174789/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/174789/rus/12.07.2026
+caused_by:
+  code: '225342'
+  key: V2600038731
+  requisite: Приказ Министра сельского хозяйства Республики Казахстан от 15 мая 2026 года № 191. Зарегистрирован в Министерстве юстиции Республики Казахстан 18 мая 2026 года № 38731
+  title:
+    rus: О внесении изменений в некоторые приказы Министра сельского хозяйства Республики Казахстан
+    kaz: Қазақстан Республикасы Ауыл шаруашылығы министрінің кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/225342/rus
