@@ -37,12 +37,19 @@ versions:
   cause:
     code: '223163'
     key: V2600038166
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '223163'
+    key: V2600038166
 version_date:
-  kaz: 2026-03-13
-  rus: 2026-03-13
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/158616/kaz/13.03.2026
-  rus: https://zan.gov.kz/client/#!/doc/158616/rus/13.03.2026
+  kaz: https://zan.gov.kz/client/#!/doc/158616/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/158616/rus/12.07.2026
 caused_by:
   code: '223163'
   key: V2600038166
