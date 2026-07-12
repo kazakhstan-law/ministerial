@@ -25,12 +25,19 @@ versions:
   cause:
     code: '224524'
     key: V2600038532
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '224524'
+    key: V2600038532
 version_date:
-  kaz: 2026-04-22
-  rus: 2026-04-22
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/149200/kaz/22.04.2026
-  rus: https://zan.gov.kz/client/#!/doc/149200/rus/22.04.2026
+  kaz: https://zan.gov.kz/client/#!/doc/149200/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/149200/rus/12.07.2026
 caused_by:
   code: '224524'
   key: V2600038532
