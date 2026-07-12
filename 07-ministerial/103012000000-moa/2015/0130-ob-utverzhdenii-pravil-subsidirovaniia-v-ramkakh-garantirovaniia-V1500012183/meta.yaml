@@ -116,12 +116,19 @@ versions:
   cause:
     code: '227177'
     key: V2600039148
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227177'
+    key: V2600039148
 version_date:
-  kaz: 2026-06-30
-  rus: 2026-06-30
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/95223/kaz/30.06.2026
-  rus: https://zan.gov.kz/client/#!/doc/95223/rus/30.06.2026
+  kaz: https://zan.gov.kz/client/#!/doc/95223/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/95223/rus/12.07.2026
 caused_by:
   code: '227177'
   key: V2600039148
