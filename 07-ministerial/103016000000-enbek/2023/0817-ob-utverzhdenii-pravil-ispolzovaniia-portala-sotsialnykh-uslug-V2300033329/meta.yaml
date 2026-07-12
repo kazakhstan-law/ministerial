@@ -24,12 +24,19 @@ versions:
   cause:
     code: '225673'
     key: V2600038805
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225673'
+    key: V2600038805
 version_date:
-  kaz: 2026-05-26
-  rus: 2026-05-26
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/185453/kaz/26.05.2026
-  rus: https://zan.gov.kz/client/#!/doc/185453/rus/26.05.2026
+  kaz: https://zan.gov.kz/client/#!/doc/185453/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/185453/rus/12.07.2026
 caused_by:
   code: '225673'
   key: V2600038805
