@@ -88,12 +88,19 @@ versions:
   cause:
     code: '225862'
     key: V2600038849
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225862'
+    key: V2600038849
 version_date:
-  kaz: 2026-05-29
-  rus: 2026-05-29
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/100575/kaz/29.05.2026
-  rus: https://zan.gov.kz/client/#!/doc/100575/rus/29.05.2026
+  kaz: https://zan.gov.kz/client/#!/doc/100575/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/100575/rus/12.07.2026
 caused_by:
   code: '225862'
   key: V2600038849
