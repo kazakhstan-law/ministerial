@@ -25,12 +25,19 @@ versions:
   cause:
     code: '225761'
     key: V2600038816
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225761'
+    key: V2600038816
 version_date:
-  kaz: 2026-05-26
-  rus: 2026-05-26
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/211636/kaz/26.05.2026
-  rus: https://zan.gov.kz/client/#!/doc/211636/rus/26.05.2026
+  kaz: https://zan.gov.kz/client/#!/doc/211636/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/211636/rus/12.07.2026
 caused_by:
   code: '225761'
   key: V2600038816
