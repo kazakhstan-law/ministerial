@@ -18,9 +18,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '224979'
+    key: V2600038661
 version_date:
-  kaz: 2025-11-24
-  rus: 2025-11-24
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/217562/kaz/24.11.2025
-  rus: https://zan.gov.kz/client/#!/doc/217562/rus/24.11.2025
+  kaz: https://zan.gov.kz/client/#!/doc/217562/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/217562/rus/12.07.2026
+caused_by:
+  code: '224979'
+  key: V2600038661
+  requisite: Приказ Министра просвещения Республики Казахстан от 30 апреля 2026 года № 113-НҚ. Зарегистрирован в Министерстве юстиции Республики Казахстан 5 мая 2026 года № 38661
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/224979/rus
