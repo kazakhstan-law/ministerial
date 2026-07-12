@@ -39,12 +39,19 @@ versions:
   cause:
     code: '226320'
     key: V2600038936
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '226320'
+    key: V2600038936
 version_date:
-  kaz: 2026-06-10
-  rus: 2026-06-10
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/180494/kaz/10.06.2026
-  rus: https://zan.gov.kz/client/#!/doc/180494/rus/10.06.2026
+  kaz: https://zan.gov.kz/client/#!/doc/180494/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/180494/rus/12.07.2026
 caused_by:
   code: '226320'
   key: V2600038936
