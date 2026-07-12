@@ -46,12 +46,19 @@ versions:
   cause:
     code: '226009'
     key: V2600038891
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '226009'
+    key: V2600038891
 version_date:
-  kaz: 2026-06-02
-  rus: 2026-06-02
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/108299/kaz/02.06.2026
-  rus: https://zan.gov.kz/client/#!/doc/108299/rus/02.06.2026
+  kaz: https://zan.gov.kz/client/#!/doc/108299/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/108299/rus/12.07.2026
 caused_by:
   code: '226009'
   key: V2600038891
