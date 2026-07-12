@@ -113,7 +113,9 @@
 
 <a id="annex_0__para_7"></a>
 
-7. Информация в Регистр выбросов и переноса загрязнителей представляется операторами посредством заполнения форм отчетности в информационной системе Регистра выбросов и переноса загрязнителей и подписания данной формы электронной цифровой подписью лица, уполномоченного соответствующим оператором на представление от его имени информации в Регистр выбросов и переноса загрязнителей.
+7. Информация в Регистр выбросов и переноса загрязнителей представляется операторами посредством заполнения форм отчетности в цифровой системе Регистра выбросов и переноса загрязнителей и подписания данной формы электронной цифровой подписью лица, уполномоченного соответствующим оператором на представление от его имени информации в Регистр выбросов и переноса загрязнителей.
+
+> *Сноска. Пункт 7 в редакции приказа Министра экологии и природных ресурсов РК от 13.05.2026 № 88 (вводится в действие с 12.07.2026).*
 
 <a id="annex_0__para_8"></a>
 
@@ -199,11 +201,13 @@
 
 20. Когда общественность не имеет доступа к информации, содержащейся в Регистре выбросов и переноса загрязнителей, уполномоченный орган в области охраны окружающей среды обеспечивает ее:
 
-    посредством государственной услуги «Представление экологической информации»;
+    посредством государственной и социально ответственной услуги «Представление экологической информации»;
 
     представление информации по запросу не позднее, чем в течение тридцати календарных дней после получения соответствующего запроса;
 
     организацию электронного доступа к данным Регистра выбросов и переноса загрязнителей в доступных для общественности местах (в территориальных органах уполномоченного органа).
+
+> *Сноска. Пункт 20 в редакции приказа Министра экологии и природных ресурсов РК от 13.05.2026 № 88 (вводится в действие с 12.07.2026).*
 
 <a id="annex_0__para_21"></a>
 
@@ -635,26 +639,30 @@
 Знак "*" означает, что пороговое значение производительности к этому виду деятельности не применяется (требование о представлении отчетности распространяется на все объекты вне зависимости от мощности производства).
 
 > *Приложение 2*  
-> *к Правилам ведения Регистра выбросов и переноса загрязнителей*
+> *к Правилам ведения*  
+> *Регистра выбросов и*  
+> *переноса загрязнителей*
 
-Перечень загрязнителей с пороговыми значениями выбросов в воздух для отчетности по отраслям промышленности (видам деятельности)
+## Перечень загрязнителей с пороговыми значениями выбросов в воздух для отчетности по отраслям промышленности (видам деятельности)
+
+> *Сноска. Приложение 2 в редакции приказа Министра экологии и природных ресурсов РК от 13.05.2026 № 88 (вводится в действие с 12.07.2026).*
 
 <table>
 <tr>
 <td rowspan="2">№ п/п</td>
 <td rowspan="2">Категория (группа) веществ*</td>
-<td rowspan="2">Номер по CAS**</td>
+<td rowspan="2">Номер по CAS **</td>
 <td rowspan="2">Загрязнитель</td>
-<td colspan="15">Пороговые значения выбросов в воздух по отраслям промышленности (видам деятельности), кг/год</td>
+<td colspan="8">Пороговые значения выбросов в воздух по отраслям промышленности (видам деятельности), кг/год</td>
 </tr>
 <tr>
-<td colspan="2">Энергетика</td>
-<td colspan="2">Производство и обработка металлов</td>
-<td colspan="2">Промышленность по переработке минерального сырья</td>
-<td colspan="2">Химическая промышленность</td>
-<td colspan="2">Управление отходами и сточными водами</td>
-<td colspan="2">Производство и обработка бумаги и древесины</td>
-<td colspan="2">Интенсивное животноводство и аквакультура</td>
+<td>Энергетика</td>
+<td>Производство и обработка металлов</td>
+<td>Промышленность по переработке минерального сырья</td>
+<td>Химическая промышленность</td>
+<td>Управление отходами и сточными водами</td>
+<td>Производство и обработка бумаги и древесины</td>
+<td>Интенсивное животноводство и аквакультура</td>
 <td>Пищевая промышленность</td>
 </tr>
 <tr>
@@ -662,13 +670,13 @@
 <td>2</td>
 <td>3</td>
 <td>4</td>
-<td colspan="2">5</td>
-<td colspan="2">6</td>
-<td colspan="2">7</td>
-<td colspan="2">8</td>
-<td colspan="2">9</td>
-<td colspan="2">10</td>
-<td colspan="2">11</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
 <td>12</td>
 </tr>
 <tr>
@@ -676,13 +684,13 @@
 <td>1</td>
 <td>74-82-8</td>
 <td>Метан (СН4)</td>
-<td colspan="2">100 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2"></td>
-<td colspan="2">100 000</td>
+<td>100 000</td>
+<td></td>
+<td></td>
+<td>100 000</td>
+<td>100 000</td>
+<td></td>
+<td>100 000</td>
 <td>100 000</td>
 </tr>
 <tr>
@@ -690,13 +698,13 @@
 <td>1</td>
 <td>630-08-0</td>
 <td>Оксид углерода (СО)</td>
-<td colspan="2">500 000</td>
-<td colspan="2">500 000</td>
-<td colspan="2">500 000</td>
-<td colspan="2">500 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>500 000</td>
+<td>500 000</td>
+<td>500 000</td>
+<td>500 000</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -704,13 +712,13 @@
 <td>1</td>
 <td>124-38-9</td>
 <td>Диоксид углерода (СО2)</td>
-<td colspan="2">100 000 000</td>
-<td colspan="2">100 000 000</td>
-<td colspan="2">100 000 000</td>
-<td colspan="2">100 000 000</td>
-<td colspan="2">100 000 000</td>
-<td colspan="2">100 000 000</td>
-<td colspan="2">100 000 000</td>
+<td>100 000 000</td>
+<td>100 000 000</td>
+<td>100 000 000</td>
+<td>100 000 000</td>
+<td>100 000 000</td>
+<td>100 000 000</td>
+<td>100 000 000</td>
 <td>100 000 000</td>
 </tr>
 <tr>
@@ -718,13 +726,13 @@
 <td>1</td>
 <td></td>
 <td>Гидрофторуглероды (ГФУ)</td>
-<td colspan="2"></td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td>100</td>
+<td>100</td>
+<td></td>
+<td>100</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -732,13 +740,13 @@
 <td>1</td>
 <td>10024-97-2</td>
 <td>Оксид азота (N2O)</td>
-<td colspan="2">10 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>10 000</td>
+<td></td>
+<td></td>
+<td>10 000</td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -746,13 +754,13 @@
 <td>1</td>
 <td>7664-41-7</td>
 <td>Аммиак (NH3)</td>
-<td colspan="2"></td>
-<td colspan="2">10 000</td>
-<td colspan="2"></td>
-<td colspan="2">10 000</td>
-<td colspan="2">10 000</td>
-<td colspan="2"></td>
-<td colspan="2">10 000</td>
+<td></td>
+<td>10 000</td>
+<td></td>
+<td>10 000</td>
+<td>10 000</td>
+<td></td>
+<td>10 000</td>
 <td></td>
 </tr>
 <tr>
@@ -760,27 +768,27 @@
 <td>1</td>
 <td></td>
 <td>Неметановые летучие органические соединения (НМЛОС)</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2"></td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>8</td>
 <td>1</td>
 <td></td>
-<td>Оксиды азота (NOX/NO2)</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
-<td colspan="2">100 000</td>
+<td>Оксиды азота (NOX/ NO2)</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
+<td>100 000</td>
 <td>100 000</td>
 </tr>
 <tr>
@@ -788,13 +796,13 @@
 <td>1</td>
 <td></td>
 <td>Перфторуглероды (ПФУ)</td>
-<td colspan="2"></td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td>100</td>
+<td></td>
+<td>100</td>
+<td>100</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -802,27 +810,27 @@
 <td>1</td>
 <td>2551-62-4</td>
 <td>Гексафторид серы (шестифтористая сера, SF6)</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>50</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td>11</td>
 <td>1</td>
 <td></td>
-<td>Оксиды серы (SOX/SO2)</td>
-<td colspan="2">150 000</td>
-<td colspan="2">150 000</td>
-<td colspan="2">150 000</td>
-<td colspan="2">150 000</td>
-<td colspan="2">150 000</td>
-<td colspan="2">150 000</td>
-<td colspan="2">150 000</td>
+<td>Оксиды серы (SOX/ SO2)</td>
+<td>150 000</td>
+<td>150 000</td>
+<td>150 000</td>
+<td>150 000</td>
+<td>150 000</td>
+<td>150 000</td>
+<td>150 000</td>
 <td></td>
 </tr>
 <tr>
@@ -830,13 +838,13 @@
 <td>1</td>
 <td></td>
 <td>Гидрохлорфторуглероды (ГХФУ)</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
 <td>1</td>
 </tr>
 <tr>
@@ -844,13 +852,13 @@
 <td>1</td>
 <td></td>
 <td>Галогенсодержащие углеводороды</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
 <td>1</td>
 </tr>
 <tr>
@@ -858,13 +866,13 @@
 <td>2</td>
 <td>7440-38-2</td>
 <td>Мышьяк и его соединения (в пересчете на As)</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -872,13 +880,13 @@
 <td>2</td>
 <td>7440-43-9</td>
 <td>Кадмий и его соединения (в пересчете на Cd)</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -886,13 +894,13 @@
 <td>2</td>
 <td>7440-47-3</td>
 <td>Хром и его соединения (в пересчете на Cr)</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -900,13 +908,13 @@
 <td>2</td>
 <td>7440-50-8</td>
 <td>Медь и ее соединения (в пересчете на Cu)</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -914,13 +922,13 @@
 <td>2</td>
 <td>7439-97-6</td>
 <td>Ртуть и ее соединения (в пересчете на Hg)</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -928,13 +936,13 @@
 <td>2</td>
 <td>7440-02-0</td>
 <td>Никель и его соединения (в пересчете на Ni)</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -942,13 +950,13 @@
 <td>2</td>
 <td>7439-92-1</td>
 <td>Свинец и его соединения (в пересчете на Pb)</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -956,13 +964,13 @@
 <td>2</td>
 <td>7440-66-6</td>
 <td>Цинк и его соединения (в пересчете на Zn)</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -970,13 +978,13 @@
 <td>3</td>
 <td>309-00-2</td>
 <td>Альдрин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -984,13 +992,13 @@
 <td>3</td>
 <td>57-74-9</td>
 <td>Хлордан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -998,13 +1006,13 @@
 <td>3</td>
 <td>143-50-0</td>
 <td>Хлордекон</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1012,13 +1020,13 @@
 <td>4</td>
 <td>50-29-3</td>
 <td>Дихлордифенил-трихлорэтан ДДТ</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1026,13 +1034,13 @@
 <td>4</td>
 <td>107-06-2</td>
 <td>1,2-дихлорэтан (ДХЭ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1 000</td>
+<td>1 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1040,13 +1048,13 @@
 <td>4</td>
 <td>75-09-2</td>
 <td>Дихлорметан (ДХМ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1 000</td>
+<td>1 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1054,13 +1062,13 @@
 <td>4</td>
 <td>60-57-1</td>
 <td>Дильдрин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1068,13 +1076,13 @@
 <td>4</td>
 <td>72-20-8</td>
 <td>Эндрин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1082,13 +1090,13 @@
 <td>4</td>
 <td>76-44-8</td>
 <td>Гептахлор</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1096,13 +1104,13 @@
 <td>4</td>
 <td>118-74-1</td>
 <td>Гексахлорбензол (ГХБ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1110,13 +1118,13 @@
 <td>4</td>
 <td>608-73-1</td>
 <td>1,2,3,4,5,6-гексахлорциклогексан (ГХЦГ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1124,13 +1132,13 @@
 <td>4</td>
 <td>58-89-9</td>
 <td>Линдан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1138,13 +1146,13 @@
 <td>4</td>
 <td>2385-85-5</td>
 <td>Мирекс</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1152,13 +1160,13 @@
 <td>4</td>
 <td></td>
 <td>Полихлордибензодиоксины (ПХДД), полихлордибензофураны (ПХДФ)/диоксины, фураны</td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
+<td>0,001</td>
+<td>0,001</td>
+<td>0,001</td>
+<td>0,001</td>
+<td>0,001</td>
+<td>0,001</td>
+<td>0,001</td>
 <td>0,001</td>
 </tr>
 <tr>
@@ -1166,13 +1174,13 @@
 <td>4</td>
 <td>608-93-5</td>
 <td>Пентахлорбензол</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1180,13 +1188,13 @@
 <td>4</td>
 <td>87-86-5</td>
 <td>Пентахлорфенол (ПХФ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1194,13 +1202,13 @@
 <td>4</td>
 <td>1336-36-3</td>
 <td>Полихлорированные дифенилы (ПХД)</td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
+<td>0,1</td>
+<td>0,1</td>
+<td>0,1</td>
+<td>0,1</td>
+<td>0,1</td>
+<td>0,1</td>
+<td>0,1</td>
 <td>0,1</td>
 </tr>
 <tr>
@@ -1208,13 +1216,13 @@
 <td>4</td>
 <td>127-18-4</td>
 <td>Тетрахлорэтилен (ТХЭ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">2 000</td>
-<td colspan="2">2 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2 000</td>
+<td>2 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1222,13 +1230,13 @@
 <td>4</td>
 <td>56-23-5</td>
 <td>Тетрахлорметан (ТХМ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>100</td>
+<td>100</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1236,13 +1244,13 @@
 <td>4</td>
 <td>12002-48-1</td>
 <td>Трихлорбензолы (ТХБ)</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>10</td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1250,13 +1258,13 @@
 <td>4</td>
 <td>71-55-6</td>
 <td>1,1,1-трихлорэтан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1000</td>
-<td colspan="2">1000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1000</td>
+<td>1000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1264,13 +1272,13 @@
 <td>4</td>
 <td>79-34-5</td>
 <td>1,1,2,2-тетрахлорэтан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>50</td>
+<td>50</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1278,13 +1286,13 @@
 <td>4</td>
 <td>79-01-6</td>
 <td>Трихлорэтилен</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">2 000</td>
-<td colspan="2">2 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2 000</td>
+<td>2 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1292,13 +1300,13 @@
 <td>4</td>
 <td>67-66-3</td>
 <td>Трихлорметан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">500</td>
-<td colspan="2">500</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>500</td>
+<td>500</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1306,13 +1314,13 @@
 <td>4</td>
 <td>8001-35-2</td>
 <td>Токсафен</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1320,13 +1328,13 @@
 <td>4</td>
 <td>75-01-4</td>
 <td>Винилхлорид</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1 000</td>
+<td>1 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1334,13 +1342,13 @@
 <td>5</td>
 <td>120-12-7</td>
 <td>Антрацен</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1348,13 +1356,13 @@
 <td>5</td>
 <td>71-43-2</td>
 <td>Бензол</td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>1 000</td>
+<td>1 000</td>
+<td>1 000</td>
+<td>1 000</td>
+<td>1 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1362,13 +1370,13 @@
 <td>5</td>
 <td>75-21-8</td>
 <td>Оксид этилена</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1 000</td>
-<td colspan="2">1 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1 000</td>
+<td>1 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1376,13 +1384,13 @@
 <td>5</td>
 <td>91-20-3</td>
 <td>Нафталин</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>100</td>
+<td>100</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1390,13 +1398,13 @@
 <td>5</td>
 <td>117-81-7</td>
 <td>Ди-(2-этилгексил)фталат (ДЭГФ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1404,13 +1412,13 @@
 <td>5</td>
 <td></td>
 <td>Полициклические ароматические углеводороды (ПАУ)***</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1418,13 +1426,13 @@
 <td>6</td>
 <td></td>
 <td>Хлор и его неорганические соединения (в пересчете на HCl)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10 000</td>
-<td colspan="2">10 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td>10 000</td>
+<td>10 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1432,13 +1440,13 @@
 <td>6</td>
 <td>1332-21-4</td>
 <td>Асбест</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1446,13 +1454,13 @@
 <td>6</td>
 <td></td>
 <td>Фтор и его неорганические соединения (в пересчете на HF)</td>
-<td colspan="2"></td>
-<td colspan="2">5000</td>
-<td colspan="2">5000</td>
-<td colspan="2">5 000</td>
-<td colspan="2">5 000</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td>5000</td>
+<td>5000</td>
+<td>5 000</td>
+<td>5 000</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1460,13 +1468,13 @@
 <td>6</td>
 <td>74-90-8</td>
 <td>Цианистый водород (HCN)</td>
-<td colspan="2"></td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2">200</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td>200</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
@@ -1474,44 +1482,30 @@
 <td>6</td>
 <td></td>
 <td>Взвешенные частицы РМ10</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
 <td>50 000</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="3"></td>
-</tr>
-<tr>
 <td>*</td>
-<td colspan="18">Категории химических веществ: 1 – газообразные вещества, 2 – токсичные металлы, 3 – пестициды, 4 – хлорсодержащие органические вещества/параметры, 5 – другие органические вещества/параметры (антрацен, бензол, ПАУ), 6 – другие неорганические вещества/параметры (цианистый водород, общее количество азота, РМ10, хлориды)</td>
+<td colspan="11">Категории химических веществ: 1 – газообразные вещества, 2 – токсичные металлы, 3 – пестициды, 4 – хлорсодержащие органические вещества/параметры, 5 – другие органические вещества/параметры (антрацен, бензол, ПАУ), 6 – другие неорганические вещества/параметры (цианистый водород, общее количество азота, РМ10, хлориды)</td>
 </tr>
 <tr>
 <td>**</td>
-<td colspan="18">Номер по CAS** - уникальный численный идентификатор химических соединений, полимеров, биологических последовательностей нуклеотидов или аминокислот, смесей и сплавов, внесённых в реестр Химической реферативной службы (англ. Chemical Abstracts Service), которая является подразделением Американского химического общества. Уникальный идентификатор предназначен для большего удобства поиска упоминаний в литературе за счёт устранения проблемы возможного различного наименования одного и того же. В настоящее время практически все химические базы данных имеют поиск по регистрационному номеру CAS. Номер CAS записывается в виде трёх групп арабских чисел, разделённых дефисами.</td>
+<td colspan="11">Номер по CAS** - уникальный численный идентификатор химических соединений, полимеров, биологических последовательностей нуклеотидов или аминокислот, смесей и сплавов, внесенных в реестр Химической реферативной службы (англ. Chemical Abstracts Service), которая является подразделением Американского химического общества. Уникальный идентификатор предназначен для большего удобства поиска упоминаний в литературе за счет устранения проблемы возможного различного наименования одного и того же. В настоящее время практически все химические базы данных имеют поиск по регистрационному номеру CAS. Номер CAS записывается в виде трех групп арабских чисел, разделенных дефисами.</td>
 </tr>
 <tr>
 <td>***</td>
-<td colspan="18">Полициклические ароматические углеводороды (ПАУ) измеряются как бензо(а)пирен, бензо(в)флуорантен, бензо(к) флуорантен, идено(1,2,3-cd)пирен.</td>
+<td colspan="11">Полициклические ароматические углеводороды (ПАУ) измеряются как бензо(а)пирен, бензо(в)флуорантен, бензо(к) флуорантен, идено(1,2,3-cd)пирен.</td>
 </tr>
 </table>
 
-Перечень загрязнителей с пороговыми значениями сбросов в воду для отчетности по отраслям промышленности (видам деятельности)
+## Перечень загрязнителей с пороговыми значениями сбросов в воду для отчетности по отраслям промышленности (видам деятельности)
 
 <table>
 <tr>
@@ -1519,897 +1513,869 @@
 <td rowspan="2">Категория (группа) веществ*</td>
 <td rowspan="2">Номер по CAS**</td>
 <td rowspan="2">Загрязнитель</td>
-<td colspan="15">Пороговые значения сбросов в воду по отраслям промышленности (видам деятельности), кг/год</td>
+<td colspan="8">Пороговые значения сбросов в воду по отраслям промышленности (видам деятельности), кг/год</td>
 </tr>
 <tr>
-<td colspan="2">Энергетика</td>
-<td colspan="2">Производство и обработка металлов</td>
-<td colspan="2">Промышленность по переработке минерального сырья</td>
-<td colspan="2">Химическая промышленность</td>
-<td colspan="2">Управление отходами и сточными водами</td>
-<td colspan="2">Производство и обработка бумаги и древесины</td>
+<td>Энергетика</td>
+<td>Производство и обработка металлов</td>
+<td>Промышленность по переработке минерального сырья</td>
+<td>Химическая промышленность</td>
+<td>Управление отходами и сточными водами</td>
+<td>Производство и обработка бумаги и древесины</td>
 <td>Интенсивное животноводство и аквакультура</td>
-<td colspan="2">Пищевая промышленность</td>
+<td>Пищевая промышленность</td>
 </tr>
 <tr>
 <td>1</td>
 <td>2</td>
 <td>3</td>
 <td>4</td>
-<td colspan="2">5</td>
-<td colspan="2">6</td>
-<td colspan="2">7</td>
-<td colspan="2">8</td>
-<td colspan="2">9</td>
-<td colspan="2">10</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+<td>10</td>
 <td>11</td>
-<td colspan="2">12</td>
+<td>12</td>
 </tr>
 <tr>
 <td>1</td>
 <td>2</td>
 <td>7440-38-2</td>
 <td>Мышьяк и его соединения (в виде As)</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2"></td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>2</td>
 <td>2</td>
 <td>7440-43-9</td>
 <td>Кадмий и его соединения (в виде Cd)</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2"></td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>3</td>
 <td>2</td>
 <td>7440-47-3</td>
 <td>Хром и его соединения (в виде Cr)</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>4</td>
 <td>2</td>
 <td>7440-50-8</td>
 <td>Медь и ее соединения (в виде Cu)</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
+<td>50</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>5</td>
 <td>2</td>
 <td>7439-97-6</td>
 <td>Ртуть и ее соединения (в виде Hg)</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>6</td>
 <td>2</td>
 <td>7440-02-0</td>
 <td>Никель и его соединения (в виде Ni)</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2"></td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>7</td>
 <td>2</td>
 <td>7439-92-1</td>
 <td>Свинец и его соединения (в виде Pb)</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2"></td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>8</td>
 <td>2</td>
 <td>7440-66-6</td>
 <td>Цинк и его соединения (в виде Zn)</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2">100</td>
-<td colspan="2"></td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>9</td>
 <td>3</td>
 <td>15972-60-8</td>
 <td>Алахлор</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>10</td>
 <td>3</td>
 <td>309-00-2</td>
 <td>Альдрин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>11</td>
 <td>3</td>
 <td>1912-24-9</td>
 <td>Атразин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>12</td>
 <td>3</td>
 <td>57-74-9</td>
 <td>Хлордан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>13</td>
 <td>3</td>
 <td>143-50-0</td>
 <td>Хлордекон</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>14</td>
 <td>3</td>
 <td>470-90-6</td>
 <td>Хлорфенвинфос</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>15</td>
 <td>4</td>
 <td>85535-84-8</td>
 <td>Хлороалканы (C10-С13), короткоцепочечные хлорированные парафины</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>16</td>
 <td>4</td>
 <td>2921-88-2</td>
 <td>Хлорпирифос</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>17</td>
 <td>4</td>
 <td>50-29-3</td>
 <td>Дихлордифенил-трихлорэтан ДДТ</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>18</td>
 <td>4</td>
 <td>107-06-2</td>
 <td>1,2-дихлорэтан (ДХЭ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>19</td>
 <td>4</td>
 <td>75-09-2</td>
 <td>Дихлорметан (ДХМ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>20</td>
 <td>4</td>
 <td>60-57-1</td>
 <td>Дильдрин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>21</td>
 <td>4</td>
 <td>330-54-1</td>
 <td>Диурон</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>22</td>
 <td>4</td>
 <td>115-29-7</td>
 <td>Эндосульфан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>23</td>
 <td>4</td>
 <td>72-20-8</td>
 <td>Эндрин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>24</td>
 <td>4</td>
 <td></td>
 <td>Галогенизированные органические соединения (в пересчете на адсорбируемые органические галогениды АОГ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1000</td>
-<td colspan="2">1000</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1000</td>
+<td>1000</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>25</td>
 <td>4</td>
 <td>76-44-8</td>
 <td>Гептахлор</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>26</td>
 <td>4</td>
 <td>118-74-1</td>
 <td>Гексахлорбензол (ГХБ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>27</td>
 <td>4</td>
 <td>87-68-3</td>
 <td>Гексахлорбутадиен (ГХБД)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>28</td>
 <td>4</td>
 <td>608-73-1</td>
 <td>1,2,3,4,5,6-гексахлорциклогексан (ГХЦГ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>29</td>
 <td>4</td>
 <td>58-89-9</td>
 <td>Линдан</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>30</td>
 <td>4</td>
 <td>2385-85-5</td>
 <td>Мирекс</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>31</td>
 <td>4</td>
 <td></td>
 <td>Полихлордибензодиоксины (ПХДД), полихлордибензофураны (ПХДФ)/диоксины, фураны</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">0,001</td>
-<td colspan="2">0,001</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>0,001</td>
+<td>0,001</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>32</td>
 <td>4</td>
 <td>608-93-5</td>
 <td>Пентахлорбензол</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>33</td>
 <td>4</td>
 <td>87-86-5</td>
 <td>Пентахлорфенол (ПХФ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>34</td>
 <td>4</td>
 <td>1336-36-3</td>
 <td>Полихлорированные дифенилы (ПХД)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">0,1</td>
-<td colspan="2">0,1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>0,1</td>
+<td>0,1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>35</td>
 <td>4</td>
 <td>122-34-9</td>
 <td>Симазин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>36</td>
 <td>4</td>
 <td>8001-35-2</td>
 <td>Токсафен</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>37</td>
 <td>4</td>
 <td>75-01-4</td>
 <td>Винилхлорид</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>38</td>
 <td>5</td>
 <td>120-12-7</td>
 <td>Антрацен</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>39</td>
 <td>5</td>
 <td>71-43-2</td>
 <td>Бензол</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>40</td>
 <td>5</td>
 <td></td>
 <td>Бромированные дифениловые эфиры (БДЭ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>41</td>
 <td>5</td>
 <td></td>
 <td>Нонилфенол этоксилаты (НФ/НФЭ) и связанные с ними вещества</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>42</td>
 <td>5</td>
 <td>100-41-4</td>
 <td>Этилбензол</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>43</td>
 <td>5</td>
 <td>75-21-8</td>
 <td>Оксид этилена</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>44</td>
 <td>5</td>
 <td>34123-59-6</td>
 <td>Изопротурон</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>45</td>
 <td>5</td>
 <td>91-20-3</td>
 <td>Нафталин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">10</td>
-<td colspan="2">10</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>46</td>
 <td>5</td>
 <td></td>
 <td>Органотиновые соединения (в пересчете на Sn)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>50</td>
+<td>50</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>47</td>
 <td>5</td>
 <td>117-81-7</td>
 <td>Ди-(2-этилгексил)фталат (ДЭГФ)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>48</td>
 <td>5</td>
 <td>108-95-2</td>
 <td>Фенолы (в пересчете на C)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">20</td>
-<td colspan="2">20</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>20</td>
+<td>20</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>49</td>
 <td>5</td>
 <td></td>
 <td>Полициклические ароматические углеводороды (ПАУ)***</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">5</td>
-<td colspan="2">5</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>50</td>
 <td>5</td>
 <td>108-88-3</td>
 <td>Толуол</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>51</td>
 <td>5</td>
 <td></td>
 <td>Трибутилин и его соединения</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>52</td>
 <td>5</td>
 <td></td>
 <td>Трифенилтин и его соединения</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>53</td>
 <td>5</td>
 <td></td>
 <td>Химическое потребление кислорода (ХПК)</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
-<td colspan="2">50 000</td>
 <td>50 000</td>
-<td colspan="2">50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
+<td>50 000</td>
 </tr>
 <tr>
 <td>54</td>
 <td>5</td>
 <td>1582-09-8</td>
 <td>Трифлуралин</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>55</td>
 <td>5</td>
 <td>1330-20-7</td>
 <td>Ксилолы</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2">200 (в пересчете на БТЭК)****</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td>200 (в пересчете на БТЭК)****</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>56</td>
 <td>6</td>
 <td></td>
 <td>Хлориды (в пересчете на Cl)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">2 000 000</td>
-<td colspan="2">2 000 000</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>2 000 000</td>
+<td>2 000 000</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>57</td>
 <td>6</td>
 <td>1332-21-4</td>
 <td>Асбест</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">1</td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>58</td>
 <td>6</td>
 <td></td>
 <td>Цианиды (в пересчете на CN)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">50</td>
-<td colspan="2">50</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>50</td>
+<td>50</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>59</td>
 <td>6</td>
 <td></td>
 <td>Фториды (в пересчете на F)</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">2 000</td>
-<td colspan="2">2 000</td>
-<td colspan="2"></td>
 <td></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td>2 000</td>
+<td>2 000</td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
+<td colspan="12">* - Категории химических веществ: 1 – газообразные вещества, 2 – токсичные металлы, 3 – пестициды, 4 – хлорсодержащие органические вещества/параметры, 5 – другие органические вещества/параметры (антрацен, бензол, ПАУ), 6 – другие неорганические вещества/параметры (цианистый водород, общее количество азота, РМ10, хлориды.)</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
+<td colspan="12">** - Номер по CAS** - уникальный численный идентификатор химических соединений, полимеров, биологических последовательностей нуклеотидов или аминокислот, смесей и сплавов, внесенных в реестр Химической реферативной службы (англ. Chemical Abstracts Service), которая является подразделением Американского химического общества. Уникальный идентификатор предназначен для большего удобства поиска упоминаний в литературе за счет устранения проблемы возможного различного наименования одного и того же. В настоящее время практически все химические базы данных имеют поиск по регистрационному номеру CAS. Номер CAS записывается в виде трех групп арабских чисел, разделенных дефисами.</td>
 </tr>
 <tr>
-<td colspan="19">* - Категории химических веществ: 1 – газообразные вещества, 2 – токсичные металлы, 3 – пестициды, 4 – хлорсодержащие органические вещества/параметры, 5 – другие органические вещества/параметры (антрацен, бензол, ПАУ), 6 – другие неорганические вещества/параметры (цианистый водород, общее количество азота, РМ10, хлориды.)</td>
+<td colspan="12">*** - Полициклические ароматические углеводороды (ПАУ) измеряются как бензо(а)пирен, бензо(в)флуорантен, бензо(к) флуорантен, идено(1,2,3-cd)пирен.</td>
 </tr>
 <tr>
-<td colspan="19">** - Номер по CAS** - уникальный численный идентификатор химических соединений, полимеров, биологических последовательностей нуклеотидов или аминокислот, смесей и сплавов, внесённых в реестр Химической реферативной службы (англ. Chemical Abstracts Service), которая является подразделением Американского химического общества. Уникальный идентификатор предназначен для большего удобства поиска упоминаний в литературе за счёт устранения проблемы возможного различного наименования одного и того же. В настоящее время практически все химические базы данных имеют поиск по регистрационному номеру CAS. Номер CAS записывается в виде трёх групп арабских чисел, разделённых дефисами.</td>
-</tr>
-<tr>
-<td colspan="19">*** - Полициклические ароматические углеводороды (ПАУ) измеряются как бензо(а)пирен, бензо(в)флуорантен, бензо(к) флуорантен, идено(1,2,3-cd)пирен.</td>
-</tr>
-<tr>
-<td colspan="19">**** - БТЭК - бензол, толуол, этилбензол и ксилол</td>
+<td colspan="12">**** - БТЭК - бензол, толуол, этилбензол и ксилол</td>
 </tr>
 </table>
 
