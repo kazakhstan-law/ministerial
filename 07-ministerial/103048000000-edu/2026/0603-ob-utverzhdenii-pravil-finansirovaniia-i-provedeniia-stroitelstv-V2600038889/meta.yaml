@@ -25,12 +25,19 @@ versions:
   cause:
     code: '226005'
     key: V2600038889
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '226005'
+    key: V2600038889
 version_date:
-  kaz: 2026-07-01
-  rus: 2026-07-01
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/226005/kaz/01.07.2026
-  rus: https://zan.gov.kz/client/#!/doc/226005/rus/01.07.2026
+  kaz: https://zan.gov.kz/client/#!/doc/226005/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/226005/rus/12.07.2026
 caused_by:
   code: '226005'
   key: V2600038889
