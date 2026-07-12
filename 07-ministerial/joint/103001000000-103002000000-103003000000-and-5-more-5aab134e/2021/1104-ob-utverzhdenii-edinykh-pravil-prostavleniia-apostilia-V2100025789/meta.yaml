@@ -31,12 +31,19 @@ versions:
   cause:
     code: '224817'
     key: V2600038620
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '224817'
+    key: V2600038620
 version_date:
-  kaz: 2026-03-27
-  rus: 2026-03-27
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/161775/kaz/27.03.2026
-  rus: https://zan.gov.kz/client/#!/doc/161775/rus/27.03.2026
+  kaz: https://zan.gov.kz/client/#!/doc/161775/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/161775/rus/12.07.2026
 caused_by:
   code: '224817'
   key: V2600038620
