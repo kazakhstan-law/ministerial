@@ -61,12 +61,19 @@ versions:
   cause:
     code: '225841'
     key: V2600038841
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '225841'
+    key: V2600038841
 version_date:
-  kaz: 2026-05-29
-  rus: 2026-05-29
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/183493/kaz/29.05.2026
-  rus: https://zan.gov.kz/client/#!/doc/183493/rus/29.05.2026
+  kaz: https://zan.gov.kz/client/#!/doc/183493/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/183493/rus/12.07.2026
 caused_by:
   code: '225841'
   key: V2600038841
