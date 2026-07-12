@@ -46,12 +46,19 @@ versions:
   cause:
     code: '224979'
     key: V2600038661
+- date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '224979'
+    key: V2600038661
 version_date:
-  kaz: 2026-04-30
-  rus: 2026-04-30
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/166079/kaz/30.04.2026
-  rus: https://zan.gov.kz/client/#!/doc/166079/rus/30.04.2026
+  kaz: https://zan.gov.kz/client/#!/doc/166079/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/166079/rus/12.07.2026
 caused_by:
   code: '224979'
   key: V2600038661
