@@ -24,12 +24,20 @@ versions:
   cause:
     code: '227074'
     key: G26JC000304
+- date: 2026-07-13
+  portal_date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227074'
+    key: G26JC000304
 version_date:
-  kaz: 2026-06-25
-  rus: 2026-06-25
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/211492/kaz/25.06.2026
-  rus: https://zan.gov.kz/client/#!/doc/211492/rus/25.06.2026
+  kaz: https://zan.gov.kz/client/#!/doc/211492/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/211492/rus/12.07.2026
 caused_by:
   code: '227074'
   key: G26JC000304
