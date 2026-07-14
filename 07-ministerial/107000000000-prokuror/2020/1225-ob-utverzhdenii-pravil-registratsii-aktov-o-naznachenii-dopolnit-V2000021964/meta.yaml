@@ -52,12 +52,20 @@ versions:
   cause:
     code: '227161'
     key: V2600039116
+- date: 2026-07-14
+  portal_date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227161'
+    key: V2600039116
 version_date:
-  kaz: 2026-06-26
-  rus: 2026-06-26
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/150921/kaz/26.06.2026
-  rus: https://zan.gov.kz/client/#!/doc/150921/rus/26.06.2026
+  kaz: https://zan.gov.kz/client/#!/doc/150921/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/150921/rus/12.07.2026
 caused_by:
   code: '227161'
   key: V2600039116
