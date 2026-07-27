@@ -18,9 +18,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-07-27
+  portal_date: 2026-07-10
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227626'
+    key: V2600039283
 version_date:
-  kaz: 2024-12-25
-  rus: 2024-12-25
+  kaz: 2026-07-10
+  rus: 2026-07-10
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/204933/kaz/25.12.2024
-  rus: https://zan.gov.kz/client/#!/doc/204933/rus/25.12.2024
+  kaz: https://zan.gov.kz/client/#!/doc/204933/kaz/10.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/204933/rus/10.07.2026
+caused_by:
+  code: '227626'
+  key: V2600039283
+  requisite: Приказ и.о. Министра культуры и информации Республики Казахстан от 10 июля 2026 года № 333-НҚ. Зарегистрирован в Министерстве юстиции Республики Казахстан 13 июля 2026 года № 39283
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/227626/rus
