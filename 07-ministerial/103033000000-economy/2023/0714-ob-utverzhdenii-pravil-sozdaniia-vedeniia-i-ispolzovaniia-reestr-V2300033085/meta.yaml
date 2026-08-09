@@ -18,9 +18,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-08-09
+  portal_date: 2026-07-20
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '228152'
+    key: V2600039407
 version_date:
-  kaz: 2023-07-14
-  rus: 2023-07-14
+  kaz: 2026-07-20
+  rus: 2026-07-20
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/184049/kaz/14.07.2023
-  rus: https://zan.gov.kz/client/#!/doc/184049/rus/14.07.2023
+  kaz: https://zan.gov.kz/client/#!/doc/184049/kaz/20.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/184049/rus/20.07.2026
+caused_by:
+  code: '228152'
+  key: V2600039407
+  requisite: Приказ Заместителя Премьер-Министра – Министра национальной экономики Республики Казахстан от 20 июля 2026 года № 107. Зарегистрирован в Министерстве юстиции Республики Казахстан 27 июля 2026 года № 39407
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/228152/rus
