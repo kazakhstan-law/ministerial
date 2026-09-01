@@ -122,7 +122,7 @@
 
     3) графы 3 таблицы 1 (Период реализации (с – до) – период реализации мероприятия, заполняется в виде цифр, означающих месяц и год (например – с 09.16 до 09.17). В тех графах, в которых не указывается срок исполнения, проставляется прочерк (-);
 
-    4) графы 4, 5, 6, 7, 8 таблицы 1 (Планируемые расходы) - планируемые финансовые расходы указывается в миллионах тенге. В тех графах, в которых не указываются планируемые расходы, проставляется прочерк (-);
+    4) графы 4, 5, 6, 7, 8 таблицы 1 (Планируемые расходы) - планируемые финансовые расходы указывается в миллионах теңге. В тех графах, в которых не указываются планируемые расходы, проставляется прочерк (-);
 
     5) графа 9 таблицы 1 (Единицы измерения) – единицы измерения энергетического ресурса, экономия которого планируется в результате внедрения данного мероприятия;
 
@@ -132,7 +132,7 @@
 
     8) графа 16 таблицы 1 (Отметка о выполнении) — данные по документам, подтверждающим выполнение данного мероприятия. Копии подтверждающих документов являются приложениями к Плану мероприятий. Если мероприятие выполнено на основании нескольких работ или с привлечением нескольких организаций, то указываются данные по каждому подтверждающему документу.
 
-> *Сноска. Пункт 10 в редакции приказа Министра по инвестициям и развитию РК от 30.11.2015 № 1127 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования).*
+> *Сноска. Пункт 10 в редакции приказа Министра по инвестициям и развитию РК от 30.11.2015 № 1127 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования); с изменением, внесенным приказом Министра промышленности и строительства РК от 14.08.2026 № 408 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования).*
 
 <a id="annex_0__para_11"></a>
 
@@ -144,7 +144,7 @@
 
     3) графы 4, 5, 6, 7, 8 таблицы 2 (Объем планируемого снижения потребления энергетических ресурсов) - объем планируемого снижения потребления энергетических ресурсов в единицах измерения, указанных в графе 3 таблицы 2 и в виде цифры с тремя знаками после запятой, означающего целое число (например, 3,721). Объем планируемого снижения потребления энергетических ресурсов указывается на каждый год;
 
-    4) графы 9, 10, 11, 12, 13 таблицы 2 (Планируемая экономия, млн. тенге) - планируемая экономия в миллионах тенге от планируемого снижения потребления энергетических ресурсов (графы 4, 5, 6, 7, 8 таблицы 2) в денежном эквиваленте;
+    4) графы 9, 10, 11, 12, 13 таблицы 2 (Планируемая экономия, млн. теңге) - планируемая экономия в миллионах теңге от планируемого снижения потребления энергетических ресурсов (графы 4, 5, 6, 7, 8 таблицы 2) в денежном эквиваленте;
 
     5) графа 14 таблицы 2 (Возможное уменьшение максимальной мощности) - возможное уменьшение максимальной мощности относится к электрической энергии (кВтч), тепловой энергии (Гкал*ч) и расходу воды (м3/ч);
 
@@ -152,7 +152,7 @@
 
     7) графа 16 таблицы 2 (Отметка о выполнении) - данные по заключению энергоаудита с указанием номера и даты заключения и наименования субъекта Государственного энергетического реестра.
 
-> *Сноска. Пункт 11 в редакции приказа Министра по инвестициям и развитию РК от 30.11.2015 № 1127 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования).*
+> *Сноска. Пункт 11 в редакции приказа Министра по инвестициям и развитию РК от 30.11.2015 № 1127 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования); с изменением, внесенным приказом Министра промышленности и строительства РК от 14.08.2026 № 408 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования).*
 
 <a id="annex_0__para_11-1"></a>
 
@@ -173,16 +173,18 @@
 12. Электронный вид Плана мероприятий разрабатывается в табличном редакторе Microsoft Excel.
 
 > *Приложение*  
-> *к Требованиям к форме и*  
-> *содержанию плана мероприятий*  
+> *к Требованиям к форме*  
+> *и содержанию плана мероприятий*  
 > *энергосбережению и повышению*  
 > *энергоэффективности*
 
-> *Сноска. Приложение в редакции приказов Министра по инвестициям и развитию РК от 30.11.2015 № 1127 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования); от 15.12.2022 № 718 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования).*
+> *Сноска. Приложение в редакции приказов Министра по инвестициям и развитию РК от 30.11.2015 № 1127 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования); от 15.12.2022 № 718 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования); Министра промышленности и строительства РК от 14.08.2026 № 408 (вводится в действие по истечении десяти календарных дней после дня его первого официального опубликования).*
 
-> *Форма*
-
-## План мероприятий по энергосбережению и повышению энергоэффективности __________________________________ на 20__ - 20__ годы полное наименование организации
+```
+План мероприятий по энергосбережению и повышению энергоэффективности
+_______________________________________________________
+на 20__ - 20__ годы (полное наименование организации)
+```
 
 Таблица 1
 
@@ -190,16 +192,19 @@
 <tr>
 <td rowspan="2">Код и номер</td>
 <td rowspan="2">Мероприятия</td>
-<td rowspan="2">Период реализации (с - до)</td>
-<td colspan="9">Планируемые расходы, млн. тенге</td>
-<td colspan="2" rowspan="2">Единица измерения</td>
+<td rowspan="2">
+Период реализации
+(с - до)
+</td>
+<td colspan="9">Планируемые расходы, млн. теңге</td>
 </tr>
 <tr>
 <td>20__</td>
 <td colspan="2">20__</td>
 <td colspan="2">20__</td>
-<td colspan="2">20__</td>
-<td colspan="2">20__</td>
+<td>20__</td>
+<td>20__</td>
+<td colspan="2">Единица измерения</td>
 </tr>
 <tr>
 <td>1</td>
@@ -208,528 +213,528 @@
 <td>4</td>
 <td colspan="2">5</td>
 <td colspan="2">6</td>
-<td colspan="2">7</td>
-<td colspan="2">8</td>
+<td>7</td>
+<td>8</td>
 <td colspan="2">9</td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Электроснабжение и освещение</td>
+<td colspan="12">Зона энергосбережения: Электроснабжение и освещение</td>
 </tr>
 <tr>
 <td>ЭиОс.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ЭиОс.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ЭиОс.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
-<td></td>
+<td colspan="7"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Теплоснабжение и отопление</td>
+<td colspan="12">Зона энергосбережения: Теплоснабжение и отопление</td>
 </tr>
 <tr>
 <td>ТиОт.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ТиОт.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ТиОт.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
+<td colspan="8"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Вентиляция, кондиционирование, увлажнение</td>
+<td colspan="12">Зона энергосбережения: Вентиляция, кондиционирование, увлажнение</td>
 </tr>
 <tr>
 <td>ВКУ.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ВКУ.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ВКУ.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
+<td colspan="8"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Водоснабжение и водоотведение</td>
+<td colspan="12">Зона энергосбережения: Водоснабжение и водоотведение</td>
 </tr>
 <tr>
 <td>ВиВ.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ВиВ.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ВиВ.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
+<td colspan="8"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Технологическое оборудование</td>
+<td colspan="12">Зона энергосбережения: Технологическое оборудование</td>
 </tr>
 <tr>
 <td>ТО.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ТО.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ТО.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
 <td></td>
+<td colspan="8"></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Приборы и средства учета и контроля, в том числе автоматизированные системы</td>
+<td colspan="12">Зона энергосбережения: Приборы и средства учета и контроля, в том числе автоматизированные системы</td>
 </tr>
 <tr>
 <td>ПУ.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ПУ.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ПУ.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
+<td colspan="8"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: Энергоменеджмент</td>
+<td colspan="12">Зона энергосбережения: Энергоменеджмент</td>
 </tr>
 <tr>
 <td>ЭМ.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ЭМ.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ЭМ.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
+<td colspan="8"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="14">Зона энергосбережения: переподготовка и повышение квалификации персонала</td>
+<td colspan="12">Зона энергосбережения: переподготовка и повышение квалификации персонала</td>
 </tr>
 <tr>
 <td>ЭМ.01</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ЭМ.02</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>ЭМ.03</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>…</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Итого:</td>
 <td></td>
 <td></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td>Всего:</td>
 <td></td>
 <td></td>
-<td colspan="10"></td>
+<td colspan="8"></td>
 <td></td>
 </tr>
 <tr>
@@ -737,16 +742,16 @@
 <td></td>
 <td colspan="2"></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
 <td></td>
+<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
 </tr>
 <tr>
 <td colspan="2">Всего по плану</td>
 <td></td>
-<td colspan="10"></td>
-<td></td>
+<td colspan="8"></td>
+<td colspan="2"></td>
 </tr>
 </table>
 
@@ -754,512 +759,411 @@
 
 <table>
 <tr>
-<td colspan="11">Объем планируемого снижения потребления энергетических ресурсов в натуральном выражении</td>
-<td colspan="2" rowspan="2">Срок окупаемости, лет</td>
-<td colspan="2" rowspan="2">Отметка о выполнении</td>
+<td colspan="5">Объем планируемого снижения потребления энергетических ресурсов в натуральном выражении</td>
+<td>Срок окупаемости, лет</td>
 </tr>
 <tr>
-<td colspan="3">20__</td>
-<td colspan="2">20__</td>
-<td colspan="2">20__</td>
-<td colspan="2">20__</td>
-<td colspan="2">20__</td>
-</tr>
-<tr>
-<td colspan="3">10</td>
-<td colspan="2">11</td>
-<td colspan="2">12</td>
-<td colspan="2">13</td>
-<td colspan="2">14</td>
-<td colspan="2">15</td>
-<td colspan="2">16</td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Электроснабжение и освещение</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td>20__</td>
+<td>20__</td>
+<td>20__</td>
+<td>20__</td>
+<td>20__</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
+<td>10</td>
+<td>11</td>
+<td>12</td>
+<td>13</td>
+<td>14</td>
+<td>15</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Теплоснабжение и отопление</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Вентиляция, кондиционирование, увлажнение</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Водоснабжение и водоотведение</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Технологическое оборудование</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Приборы и средства учета и контроля, в том числе автоматизированные системы</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="3"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="15">Зона энергосбережения: Энергоменеджмент</td>
+<td colspan="7">Зона энергосбережения: Электроснабжение и освещение</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
+<td colspan="5"></td>
 <td></td>
 </tr>
 <tr>
-<td colspan="15">Зона энергосбережения: переподготовка и повышение квалификации персонала</td>
+<td colspan="7">Зона энергосбережения: Теплоснабжение и отопление</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="7">Зона энергосбережения: Вентиляция, кондиционирование, увлажнение</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="4"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="11"></td>
-<td colspan="2"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="7">Зона энергосбережения: Водоснабжение и водоотведение</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="7">Зона энергосбережения: Технологическое оборудование</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="7">Зона энергосбережения: Приборы и средства учета и контроля, в том числе автоматизированные системы</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="7">Зона энергосбережения: Энергоменеджмент</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="7">Зона энергосбережения: переподготовка и повышение квалификации персонала</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
 <td></td>
 </tr>
 </table>
@@ -1272,8 +1176,8 @@
 <td rowspan="2">Наименование энергетического ресурса</td>
 <td colspan="5">Объем планируемого снижения потребления энергетических ресурсов (т.у.т.)</td>
 <td rowspan="2">Суммарный объем планируемого снижения потребления энергетических ресурсов (т.у.т.)</td>
-<td colspan="5">Планируемые экономия, млн. тенге</td>
-<td rowspan="2">Объем планируемой экономии, млн. тенге</td>
+<td colspan="5">Планируемые экономия, млн. теңге</td>
+<td colspan="2">Объем планируемой экономии, млн. теңге</td>
 </tr>
 <tr>
 <td>20_</td>
@@ -1285,7 +1189,8 @@
 <td>20_</td>
 <td>20_</td>
 <td>20_</td>
-<td>20_</td>
+<td colspan="2">20_</td>
+<td></td>
 </tr>
 <tr>
 <td>1</td>
@@ -1300,7 +1205,7 @@
 <td>10</td>
 <td>11</td>
 <td>12</td>
-<td>13</td>
+<td colspan="2">13</td>
 <td>14</td>
 </tr>
 <tr>
@@ -1316,7 +1221,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td colspan="2"></td>
 <td></td>
 </tr>
 <tr>
@@ -1332,7 +1237,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td colspan="2"></td>
 <td></td>
 </tr>
 <tr>
@@ -1348,7 +1253,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td colspan="2"></td>
 <td></td>
 </tr>
 <tr>
@@ -1364,7 +1269,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td colspan="2"></td>
 <td></td>
 </tr>
 <tr>
@@ -1379,7 +1284,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td colspan="2"></td>
 <td></td>
 </tr>
 </table>
@@ -1413,40 +1318,6 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="2"></td>
+<td></td>
 </tr>
 </table>
-
-<a id="annex_1__para_1"></a>
-
-1. Значение кода мероприятий:
-
-   1) ЭиОс. - электроснабжение и освещение;
-
-   2) ТиОт. - теплоснабжение и отопление;
-
-   3) ВКУ. - вентиляция, кондиционирование, увлажнение;
-
-   4) ВиВ. - Водоснабжение и водоотведение;
-
-   5) ТО. - технологическое оборудование;
-
-   6) ПУ. - приборы и средства учета и контроля, в том числе автоматизированные системы;
-
-   7) ЭМ. - энергоменеджмент;
-
-   8) ППК. - переподготовка и повышение квалификации;
-
-   9) ТТ. - твердое топливо;
-
-   10) Газ. - газ;
-
-   11) ЖТ. - жидкое топливо;
-
-   12) ЭЭ. - электрическая энергия;
-
-   13) ТЭ. - тепловая энергия;
-
-   14) В. – вода;
-
-   15) т.ут. – тонна условного топлива.
