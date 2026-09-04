@@ -53,12 +53,20 @@ versions:
   cause:
     code: '229127'
     key: V2600038705
+- date: 2026-09-04
+  portal_date: 2026-07-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '229127'
+    key: V2600038705
 version_date:
-  kaz: 2026-05-12
-  rus: 2026-05-12
+  kaz: 2026-07-12
+  rus: 2026-07-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/143327/kaz/12.05.2026
-  rus: https://zan.gov.kz/client/#!/doc/143327/rus/12.05.2026
+  kaz: https://zan.gov.kz/client/#!/doc/143327/kaz/12.07.2026
+  rus: https://zan.gov.kz/client/#!/doc/143327/rus/12.07.2026
 caused_by:
   code: '229127'
   key: V2600038705
