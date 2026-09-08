@@ -18,9 +18,25 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-09-08
+  portal_date: 2026-08-26
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '229346'
+    key: V2600039696
 version_date:
-  kaz: 2025-11-13
-  rus: 2025-11-13
+  kaz: 2026-08-26
+  rus: 2026-08-26
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/216932/kaz/13.11.2025
-  rus: https://zan.gov.kz/client/#!/doc/216932/rus/13.11.2025
+  kaz: https://zan.gov.kz/client/#!/doc/216932/kaz/26.08.2026
+  rus: https://zan.gov.kz/client/#!/doc/216932/rus/26.08.2026
+caused_by:
+  code: '229346'
+  key: V2600039696
+  requisite: Приказ Министра обороны Республики Казахстан от 26 августа 2026 года № 964. Зарегистрирован в Министерстве юстиции Республики Казахстан 26 августа 2026 года № 39696
+  title:
+    rus: О внесении изменений и дополнений в некоторые приказы Министра обороны Республики Казахстан
+    kaz: Қазақстан Республикасы Қорғаныс министрінің кейбір бұйрықтарына өзгерістер мен толықтырулар енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/229346/rus
