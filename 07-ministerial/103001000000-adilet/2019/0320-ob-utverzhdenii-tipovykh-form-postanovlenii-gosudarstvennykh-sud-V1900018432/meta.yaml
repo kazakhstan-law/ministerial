@@ -44,12 +44,19 @@ versions:
   cause:
     code: '228718'
     key: V2600039568
+- date: 2026-09-08
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '228718'
+    key: V2600039568
 version_date:
-  kaz: 2026-08-25
-  rus: 2026-08-25
+  kaz: 2026-09-08
+  rus: 2026-09-08
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/130285/kaz/25.08.2026
-  rus: https://zan.gov.kz/client/#!/doc/130285/rus/25.08.2026
+  kaz: https://zan.gov.kz/client/#!/doc/130285/kaz/08.09.2026
+  rus: https://zan.gov.kz/client/#!/doc/130285/rus/08.09.2026
 caused_by:
   code: '228718'
   key: V2600039568
