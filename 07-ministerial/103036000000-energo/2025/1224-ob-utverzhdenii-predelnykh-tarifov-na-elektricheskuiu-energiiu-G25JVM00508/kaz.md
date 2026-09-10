@@ -30,15 +30,19 @@
 
 > *Қазақстан Республикасы*  
 > *Энергетика министрінің*  
-> *2025 жылғы «___» __________*  
-> *№ ______ бұйрығына*  
-> *қосымша*
+> *2025 жылғы 24 желтоқсандағы*  
+> *№ 508-н/қ бұйрығымен*  
+> *бекітілген*
 
 ## Электр энергиясына шекті тарифтер
 
-теңге/кВтсағ
+> *Ескерту. Шекті тарифтер жаңа редакцияда - ҚР Энергетика министрінің 07.09.2026 № 336-н/қ (10.09.2026 бастап қолданысқа енгізіледі) бұйрығымен.*
 
 <table>
+<tr>
+<td colspan="6"></td>
+<td colspan="4">теңге/кВтсағ</td>
+</tr>
 <tr>
 <td rowspan="2">
 №
@@ -59,112 +63,112 @@
 <tr>
 <td>1</td>
 <td>1-топ</td>
-<td>9,50</td>
-<td>9,50</td>
-<td>9,50</td>
-<td colspan="2">9,50</td>
-<td>9,50</td>
-<td>9,50</td>
-<td>9,50</td>
+<td>10,92</td>
+<td>10,92</td>
+<td>10,92</td>
+<td colspan="2">10,92</td>
+<td>10,92</td>
+<td>10,92</td>
+<td>10,92</td>
 </tr>
 <tr>
 <td>2</td>
 <td>2-топ</td>
-<td>9,40</td>
-<td>9,40</td>
-<td>9,40</td>
-<td colspan="2">9,40</td>
-<td>9,40</td>
-<td>9,40</td>
-<td>9,40</td>
+<td>10,64</td>
+<td>10,64</td>
+<td>10,64</td>
+<td colspan="2">10,64</td>
+<td>10,64</td>
+<td>10,64</td>
+<td>10,64</td>
 </tr>
 <tr>
 <td>3</td>
 <td>3-топ</td>
-<td>15,67</td>
-<td>15,67</td>
-<td>15,67</td>
-<td colspan="2">15,67</td>
-<td>15,67</td>
-<td>15,67</td>
-<td>15,67</td>
+<td>18,49</td>
+<td>18,49</td>
+<td>18,49</td>
+<td colspan="2">18,49</td>
+<td>18,49</td>
+<td>18,49</td>
+<td>18,49</td>
 </tr>
 <tr>
 <td>4</td>
 <td>4-топ</td>
-<td>20,84</td>
-<td>20,84</td>
-<td>20,84</td>
-<td colspan="2">20,84</td>
-<td>20,84</td>
-<td>20,84</td>
-<td>20,84</td>
+<td>22,88</td>
+<td>22,88</td>
+<td>22,88</td>
+<td colspan="2">22,88</td>
+<td>22,88</td>
+<td>22,88</td>
+<td>22,88</td>
 </tr>
 <tr>
 <td>5</td>
 <td>5-топ</td>
-<td>23,25</td>
-<td>23,25</td>
-<td>23,25</td>
-<td colspan="2">23,25</td>
-<td>23,25</td>
-<td>23,25</td>
-<td>23,25</td>
+<td>39,14</td>
+<td>39,14</td>
+<td>39,14</td>
+<td colspan="2">39,14</td>
+<td>39,14</td>
+<td>39,14</td>
+<td>39,14</td>
 </tr>
 <tr>
 <td>6</td>
 <td>6-топ</td>
-<td>17,64</td>
-<td>17,64</td>
-<td>17,64</td>
-<td colspan="2">17,64</td>
-<td>17,64</td>
-<td>17,64</td>
-<td>17,64</td>
+<td>21,70</td>
+<td>21,70</td>
+<td>21,70</td>
+<td colspan="2">21,70</td>
+<td>21,70</td>
+<td>21,70</td>
+<td>21,70</td>
 </tr>
 <tr>
 <td>7</td>
 <td>7-топ</td>
-<td>17,82</td>
-<td>17,82</td>
-<td>17,82</td>
-<td colspan="2">17,82</td>
-<td>17,82</td>
-<td>17,82</td>
-<td>17,82</td>
+<td>21,20</td>
+<td>21,20</td>
+<td>21,20</td>
+<td colspan="2">21,20</td>
+<td>21,20</td>
+<td>21,20</td>
+<td>21,20</td>
 </tr>
 <tr>
 <td>8</td>
 <td>8-топ</td>
-<td>23,17</td>
-<td>23,17</td>
-<td>23,17</td>
-<td colspan="2">23,17</td>
-<td>23,17</td>
-<td>23,17</td>
-<td>23,17</td>
+<td>26,50</td>
+<td>26,50</td>
+<td>26,50</td>
+<td colspan="2">26,50</td>
+<td>26,50</td>
+<td>26,50</td>
+<td>26,50</td>
 </tr>
 <tr>
 <td>9</td>
 <td>9-топ</td>
-<td>11,71</td>
-<td>11,71</td>
-<td>11,71</td>
-<td colspan="2">11,71</td>
-<td>11,71</td>
-<td>11,71</td>
-<td>11,71</td>
+<td>13,22</td>
+<td>13,22</td>
+<td>13,22</td>
+<td colspan="2">13,22</td>
+<td>13,22</td>
+<td>13,22</td>
+<td>13,22</td>
 </tr>
 <tr>
 <td>10</td>
 <td>10-топ</td>
-<td>24,29</td>
-<td>24,29</td>
-<td>24,29</td>
-<td colspan="2">24,29</td>
-<td>24,29</td>
-<td>24,29</td>
-<td>24,29</td>
+<td>27,66</td>
+<td>27,66</td>
+<td>27,66</td>
+<td colspan="2">27,66</td>
+<td>27,66</td>
+<td>27,66</td>
+<td>27,66</td>
 </tr>
 <tr>
 <td>11</td>
@@ -180,387 +184,387 @@
 <tr>
 <td>12</td>
 <td>12-топ</td>
-<td>8,52</td>
-<td>8,52</td>
-<td>8,52</td>
-<td colspan="2">8,52</td>
-<td>8,52</td>
-<td>8,52</td>
-<td>8,52</td>
+<td>10,65</td>
+<td>10,65</td>
+<td>10,65</td>
+<td colspan="2">10,65</td>
+<td>10,65</td>
+<td>10,65</td>
+<td>10,65</td>
 </tr>
 <tr>
 <td>13</td>
 <td>13-топ</td>
-<td>30,24</td>
-<td>30,24</td>
-<td>30,24</td>
-<td colspan="2">30,24</td>
-<td>30,24</td>
-<td>30,24</td>
-<td>30,24</td>
+<td>32,97</td>
+<td>32,97</td>
+<td>32,97</td>
+<td colspan="2">32,97</td>
+<td>32,97</td>
+<td>32,97</td>
+<td>32,97</td>
 </tr>
 <tr>
 <td>14</td>
 <td>14- топ</td>
-<td>18,17</td>
-<td>18,17</td>
-<td>18,17</td>
-<td colspan="2">18,17</td>
-<td>18,17</td>
-<td>18,17</td>
-<td>18,17</td>
+<td>38,07</td>
+<td>38,07</td>
+<td>38,07</td>
+<td colspan="2">38,07</td>
+<td>38,07</td>
+<td>38,07</td>
+<td>38,07</td>
 </tr>
 <tr>
 <td>15</td>
 <td>15-топ</td>
-<td>20,52</td>
-<td>20,52</td>
-<td>20,52</td>
-<td colspan="2">20,52</td>
-<td>20,52</td>
-<td>20,52</td>
-<td>20,52</td>
+<td>32,45</td>
+<td>32,45</td>
+<td>32,45</td>
+<td colspan="2">32,45</td>
+<td>32,45</td>
+<td>32,45</td>
+<td>32,45</td>
 </tr>
 <tr>
 <td>16</td>
 <td>16-топ</td>
-<td>25,48</td>
-<td>25,48</td>
-<td>25,48</td>
-<td colspan="2">25,48</td>
-<td>25,48</td>
-<td>25,48</td>
-<td>25,48</td>
+<td>30,34</td>
+<td>30,34</td>
+<td>30,34</td>
+<td colspan="2">30,34</td>
+<td>30,34</td>
+<td>30,34</td>
+<td>30,34</td>
 </tr>
 <tr>
 <td>17</td>
 <td>17-топ</td>
-<td>24,17</td>
-<td>24,17</td>
-<td>24,17</td>
-<td colspan="2">24,17</td>
-<td>24,17</td>
-<td>24,17</td>
-<td>24,17</td>
+<td>41,90</td>
+<td>41,90</td>
+<td>41,90</td>
+<td colspan="2">41,90</td>
+<td>41,90</td>
+<td>41,90</td>
+<td>41,90</td>
 </tr>
 <tr>
 <td>18</td>
 <td>18-топ</td>
-<td>38,67</td>
-<td>38,67</td>
-<td>38,67</td>
-<td colspan="2">38,67</td>
-<td>38,67</td>
-<td>38,67</td>
-<td>38,67</td>
+<td>47,89</td>
+<td>47,89</td>
+<td>47,89</td>
+<td colspan="2">47,89</td>
+<td>47,89</td>
+<td>47,89</td>
+<td>47,89</td>
 </tr>
 <tr>
 <td>19</td>
 <td>19-топ</td>
-<td>21,05</td>
-<td>21,05</td>
-<td>21,05</td>
-<td colspan="2">21,05</td>
-<td>21,05</td>
-<td>21,05</td>
-<td>21,05</td>
+<td>45,46</td>
+<td>45,46</td>
+<td>45,46</td>
+<td colspan="2">45,46</td>
+<td>45,46</td>
+<td>45,46</td>
+<td>45,46</td>
 </tr>
 <tr>
 <td>20</td>
 <td>20-топ</td>
-<td>23,91</td>
-<td>23,91</td>
-<td>23,91</td>
-<td colspan="2">23,91</td>
-<td>23,91</td>
-<td>23,91</td>
-<td>23,91</td>
+<td>30,54</td>
+<td>30,54</td>
+<td>30,54</td>
+<td colspan="2">30,54</td>
+<td>30,54</td>
+<td>30,54</td>
+<td>30,54</td>
 </tr>
 <tr>
 <td>21</td>
 <td>21-топ</td>
-<td>18,19</td>
-<td>18,19</td>
-<td>18,19</td>
-<td colspan="2">18,19</td>
-<td>18,19</td>
-<td>18,19</td>
-<td>18,19</td>
+<td>37,70</td>
+<td>37,70</td>
+<td>37,70</td>
+<td colspan="2">37,70</td>
+<td>37,70</td>
+<td>37,70</td>
+<td>37,70</td>
 </tr>
 <tr>
 <td>22</td>
 <td>22-топ</td>
-<td>37,12</td>
-<td>37,12</td>
-<td>37,12</td>
-<td colspan="2">37,12</td>
-<td>37,12</td>
-<td>37,12</td>
-<td>37,12</td>
+<td>45,66</td>
+<td>45,66</td>
+<td>45,66</td>
+<td colspan="2">45,66</td>
+<td>45,66</td>
+<td>45,66</td>
+<td>45,66</td>
 </tr>
 <tr>
 <td>23</td>
 <td>23-топ</td>
-<td>13,13</td>
-<td>13,13</td>
-<td>13,13</td>
-<td colspan="2">13,13</td>
-<td>13,13</td>
-<td>13,13</td>
-<td>13,13</td>
+<td>19,27</td>
+<td>19,27</td>
+<td>19,27</td>
+<td colspan="2">19,27</td>
+<td>19,27</td>
+<td>19,27</td>
+<td>19,27</td>
 </tr>
 <tr>
 <td>24</td>
 <td>24-топ</td>
-<td>13,65</td>
-<td>13,65</td>
-<td>13,65</td>
-<td colspan="2">13,65</td>
-<td>13,65</td>
-<td>13,65</td>
-<td>13,65</td>
+<td>14,00</td>
+<td>14,00</td>
+<td>14,00</td>
+<td colspan="2">14,00</td>
+<td>14,00</td>
+<td>14,00</td>
+<td>14,00</td>
 </tr>
 <tr>
 <td>25</td>
 <td>25-топ</td>
-<td>13,95</td>
-<td>13,95</td>
-<td>13,95</td>
-<td colspan="2">13,95</td>
-<td>13,95</td>
-<td>13,95</td>
-<td>13,95</td>
+<td>20,97</td>
+<td>20,97</td>
+<td>20,97</td>
+<td colspan="2">20,97</td>
+<td>20,97</td>
+<td>20,97</td>
+<td>20,97</td>
 </tr>
 <tr>
 <td>26</td>
 <td>26-топ</td>
-<td>20,93</td>
-<td>20,93</td>
-<td>20,93</td>
-<td colspan="2">20,93</td>
-<td>20,93</td>
-<td>20,93</td>
-<td>20,93</td>
+<td>25,91</td>
+<td>25,91</td>
+<td>25,91</td>
+<td colspan="2">25,91</td>
+<td>25,91</td>
+<td>25,91</td>
+<td>25,91</td>
 </tr>
 <tr>
 <td>27</td>
 <td>27-топ</td>
-<td>23,26</td>
-<td>23,26</td>
-<td>23,26</td>
-<td colspan="2">23,26</td>
-<td>23,26</td>
-<td>23,26</td>
-<td>23,26</td>
+<td>37,34</td>
+<td>37,34</td>
+<td>37,34</td>
+<td colspan="2">37,34</td>
+<td>37,34</td>
+<td>37,34</td>
+<td>37,34</td>
 </tr>
 <tr>
 <td>28</td>
 <td>28-топ</td>
-<td>16,06</td>
-<td>16,06</td>
-<td>16,06</td>
-<td colspan="2">16,06</td>
-<td>16,06</td>
-<td>16,06</td>
-<td>16,06</td>
+<td>32,43</td>
+<td>32,43</td>
+<td>32,43</td>
+<td colspan="2">32,43</td>
+<td>32,43</td>
+<td>32,43</td>
+<td>32,43</td>
 </tr>
 <tr>
 <td>29</td>
 <td>29-топ</td>
-<td>15,59</td>
-<td>15,59</td>
-<td>15,59</td>
-<td colspan="2">15,59</td>
-<td>15,59</td>
-<td>15,59</td>
-<td>15,59</td>
+<td>22,85</td>
+<td>22,85</td>
+<td>22,85</td>
+<td colspan="2">22,85</td>
+<td>22,85</td>
+<td>22,85</td>
+<td>22,85</td>
 </tr>
 <tr>
 <td>30</td>
 <td>30-топ</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
-<td colspan="2">-</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>52,00</td>
+<td>52,00</td>
+<td>52,00</td>
+<td colspan="2">52,00</td>
+<td>52,00</td>
+<td>52,00</td>
+<td>52,00</td>
 </tr>
 <tr>
 <td>31</td>
 <td>31-топ</td>
-<td>16,09</td>
-<td>16,09</td>
-<td>16,09</td>
-<td colspan="2">16,09</td>
-<td>16,09</td>
-<td>16,09</td>
-<td>16,09</td>
+<td>20,97</td>
+<td>20,97</td>
+<td>20,97</td>
+<td colspan="2">20,97</td>
+<td>20,97</td>
+<td>20,97</td>
+<td>20,97</td>
 </tr>
 <tr>
 <td>32</td>
 <td>32-топ</td>
-<td>1,46</td>
-<td>1,46</td>
-<td>1,46</td>
-<td colspan="2">1,46</td>
-<td>1,46</td>
-<td>1,46</td>
-<td>1,46</td>
+<td>1,56</td>
+<td>1,56</td>
+<td>1,56</td>
+<td colspan="2">1,56</td>
+<td>1,56</td>
+<td>1,56</td>
+<td>1,56</td>
 </tr>
 <tr>
 <td>33</td>
 <td>33-топ</td>
-<td>5,04</td>
-<td>5,04</td>
-<td>5,04</td>
-<td colspan="2">5,04</td>
-<td>5,04</td>
-<td>5,04</td>
-<td>5,04</td>
+<td>5,29</td>
+<td>5,29</td>
+<td>5,29</td>
+<td colspan="2">5,29</td>
+<td>5,29</td>
+<td>5,29</td>
+<td>5,29</td>
 </tr>
 <tr>
 <td>34</td>
 <td>34-топ</td>
-<td>4,29</td>
-<td>4,29</td>
-<td>4,29</td>
-<td colspan="2">4,29</td>
-<td>4,29</td>
-<td>4,29</td>
-<td>4,29</td>
+<td>4,50</td>
+<td>4,50</td>
+<td>4,50</td>
+<td colspan="2">4,50</td>
+<td>4,50</td>
+<td>4,50</td>
+<td>4,50</td>
 </tr>
 <tr>
 <td>35</td>
 <td>35-топ</td>
-<td>9,82</td>
-<td>9,82</td>
-<td>9,82</td>
-<td colspan="2">9,82</td>
-<td>9,82</td>
-<td>9,82</td>
-<td>9,82</td>
+<td>11,00</td>
+<td>11,00</td>
+<td>11,00</td>
+<td colspan="2">11,00</td>
+<td>11,00</td>
+<td>11,00</td>
+<td>11,00</td>
 </tr>
 <tr>
 <td>36</td>
 <td>36-топ</td>
-<td>12,77</td>
-<td>12,77</td>
-<td>12,77</td>
-<td colspan="2">12,77</td>
-<td>12,77</td>
-<td>12,77</td>
-<td>12,77</td>
+<td>8,43</td>
+<td>8,43</td>
+<td>8,43</td>
+<td colspan="2">8,43</td>
+<td>8,43</td>
+<td>8,43</td>
+<td>8,43</td>
 </tr>
 <tr>
 <td>37</td>
 <td>37-топ</td>
-<td>23,58</td>
-<td>23,58</td>
-<td>23,58</td>
-<td colspan="2">23,58</td>
-<td>23,58</td>
-<td>23,58</td>
-<td>23,58</td>
+<td>52,05</td>
+<td>52,05</td>
+<td>52,05</td>
+<td colspan="2">52,05</td>
+<td>52,05</td>
+<td>52,05</td>
+<td>52,05</td>
 </tr>
 <tr>
 <td>38</td>
 <td>38-топ</td>
-<td>19,22</td>
-<td>19,22</td>
-<td>19,22</td>
-<td colspan="2">19,22</td>
-<td>19,22</td>
-<td>19,22</td>
-<td>19,22</td>
+<td>28,98</td>
+<td>28,98</td>
+<td>28,98</td>
+<td colspan="2">28,98</td>
+<td>28,98</td>
+<td>28,98</td>
+<td>28,98</td>
 </tr>
 <tr>
 <td>39</td>
 <td>39-топ</td>
-<td>18,46</td>
-<td>18,46</td>
-<td>18,46</td>
-<td colspan="2">18,46</td>
-<td>18,46</td>
-<td>18,46</td>
-<td>18,46</td>
+<td>39,41</td>
+<td>39,41</td>
+<td>39,41</td>
+<td colspan="2">39,41</td>
+<td>39,41</td>
+<td>39,41</td>
+<td>39,41</td>
 </tr>
 <tr>
 <td>40</td>
 <td>40-топ</td>
-<td>13,13</td>
-<td>13,13</td>
-<td>13,13</td>
-<td colspan="2">13,13</td>
-<td>13,13</td>
-<td>13,13</td>
-<td>13,13</td>
+<td>21,81</td>
+<td>21,81</td>
+<td>21,81</td>
+<td colspan="2">21,81</td>
+<td>21,81</td>
+<td>21,81</td>
+<td>21,81</td>
 </tr>
 <tr>
 <td>41</td>
 <td>41-топ</td>
-<td>21,07</td>
-<td>21,07</td>
-<td>21,07</td>
-<td colspan="2">21,07</td>
-<td>21,07</td>
-<td>21,07</td>
-<td>21,07</td>
+<td>45,55</td>
+<td>45,55</td>
+<td>45,55</td>
+<td colspan="2">45,55</td>
+<td>45,55</td>
+<td>45,55</td>
+<td>45,55</td>
 </tr>
 <tr>
 <td>42</td>
 <td>42-топ</td>
-<td>17,63</td>
-<td>17,63</td>
-<td>17,63</td>
-<td colspan="2">17,63</td>
-<td>17,63</td>
-<td>17,63</td>
-<td>17,63</td>
+<td>23,39</td>
+<td>23,39</td>
+<td>23,39</td>
+<td colspan="2">23,39</td>
+<td>23,39</td>
+<td>23,39</td>
+<td>23,39</td>
 </tr>
 <tr>
 <td>43</td>
 <td>43-топ</td>
-<td>14,18</td>
-<td>14,18</td>
-<td>14,18</td>
-<td colspan="2">14,18</td>
-<td>14,18</td>
-<td>14,18</td>
-<td>14,18</td>
+<td>21,91</td>
+<td>21,91</td>
+<td>21,91</td>
+<td colspan="2">21,91</td>
+<td>21,91</td>
+<td>21,91</td>
+<td>21,91</td>
 </tr>
 <tr>
 <td>44</td>
 <td>44-топ</td>
-<td>19,25</td>
-<td>19,25</td>
-<td>19,25</td>
-<td colspan="2">19,25</td>
-<td>19,25</td>
-<td>19,25</td>
-<td>19,25</td>
+<td>21,88</td>
+<td>21,88</td>
+<td>21,88</td>
+<td colspan="2">21,88</td>
+<td>21,88</td>
+<td>21,88</td>
+<td>21,88</td>
 </tr>
 <tr>
 <td>45</td>
 <td>45-топ</td>
-<td>13,06</td>
-<td>13,06</td>
-<td>13,06</td>
-<td colspan="2">13,06</td>
-<td>13,06</td>
-<td>13,06</td>
-<td>13,06</td>
+<td>24,91</td>
+<td>24,91</td>
+<td>24,91</td>
+<td colspan="2">24,91</td>
+<td>24,91</td>
+<td>24,91</td>
+<td>24,91</td>
 </tr>
 <tr>
 <td>46</td>
 <td>46-топ</td>
-<td>28,68</td>
-<td>28,68</td>
-<td>28,68</td>
-<td colspan="2">28,68</td>
-<td>28,68</td>
-<td>28,68</td>
-<td>28,68</td>
+<td>38,26</td>
+<td>38,26</td>
+<td>38,26</td>
+<td colspan="2">38,26</td>
+<td>38,26</td>
+<td>38,26</td>
+<td>38,26</td>
 </tr>
 <tr>
 <td>47</td>
@@ -576,35 +580,35 @@
 <tr>
 <td>48</td>
 <td>48-топ</td>
-<td>11,65</td>
-<td>11,65</td>
-<td>11,65</td>
-<td colspan="2">11,65</td>
-<td>11,65</td>
-<td>11,65</td>
-<td>11,65</td>
+<td>13,14</td>
+<td>13,14</td>
+<td>13,14</td>
+<td colspan="2">13,14</td>
+<td>13,14</td>
+<td>13,14</td>
+<td>13,14</td>
 </tr>
 <tr>
 <td>49</td>
 <td>49-топ</td>
-<td>18,94</td>
-<td>18,94</td>
-<td>18,94</td>
-<td colspan="2">18,94</td>
-<td>18,94</td>
-<td>18,94</td>
-<td>18,94</td>
+<td>22,48</td>
+<td>22,48</td>
+<td>22,48</td>
+<td colspan="2">22,48</td>
+<td>22,48</td>
+<td>22,48</td>
+<td>22,48</td>
 </tr>
 <tr>
 <td>50</td>
 <td>50-топ</td>
-<td>11,92</td>
-<td>11,92</td>
-<td>11,92</td>
-<td colspan="2">11,92</td>
-<td>11,92</td>
-<td>11,92</td>
-<td>11,92</td>
+<td>14,73</td>
+<td>14,73</td>
+<td>14,73</td>
+<td colspan="2">14,73</td>
+<td>14,73</td>
+<td>14,73</td>
+<td>14,73</td>
 </tr>
 <tr>
 <td>51</td>
@@ -620,46 +624,46 @@
 <tr>
 <td>52</td>
 <td>52-топ</td>
-<td>8,94</td>
-<td>8,94</td>
-<td>8,94</td>
-<td colspan="2">8,94</td>
-<td>8,94</td>
-<td>8,94</td>
-<td>8,94</td>
+<td>10,26</td>
+<td>10,26</td>
+<td>10,26</td>
+<td colspan="2">10,26</td>
+<td>10,26</td>
+<td>10,26</td>
+<td>10,26</td>
 </tr>
 <tr>
 <td>53</td>
 <td>53-топ</td>
-<td>23,66</td>
-<td>23,66</td>
-<td>23,66</td>
-<td colspan="2">23,66</td>
-<td>23,66</td>
-<td>23,66</td>
-<td>23,66</td>
+<td>26,21</td>
+<td>26,21</td>
+<td>26,21</td>
+<td colspan="2">26,21</td>
+<td>26,21</td>
+<td>26,21</td>
+<td>26,21</td>
 </tr>
 <tr>
 <td>54</td>
 <td>54-топ</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
-<td colspan="2">-</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>30,37</td>
+<td>30,37</td>
+<td>30,37</td>
+<td colspan="2">30,37</td>
+<td>30,37</td>
+<td>30,37</td>
+<td>30,37</td>
 </tr>
 <tr>
 <td>55</td>
 <td>55-топ</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
-<td colspan="2">-</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>29,63</td>
+<td>29,63</td>
+<td>29,63</td>
+<td colspan="2">29,63</td>
+<td>29,63</td>
+<td>29,63</td>
+<td>29,63</td>
 </tr>
 <tr>
 <td>56</td>
@@ -675,68 +679,68 @@
 <tr>
 <td>57</td>
 <td>57-топ</td>
-<td>56,63</td>
-<td>56,63</td>
-<td>56,63</td>
-<td colspan="2">56,63</td>
-<td>56,63</td>
-<td>56,63</td>
-<td>56,63</td>
+<td>57,80</td>
+<td>57,80</td>
+<td>57,80</td>
+<td colspan="2">57,80</td>
+<td>57,80</td>
+<td>57,80</td>
+<td>57,80</td>
 </tr>
 <tr>
 <td>58</td>
 <td>58-топ</td>
-<td>26,08</td>
-<td>26,08</td>
-<td>26,08</td>
-<td colspan="2">26,08</td>
-<td>26,08</td>
-<td>26,08</td>
-<td>26,08</td>
+<td>28,93</td>
+<td>28,93</td>
+<td>28,93</td>
+<td colspan="2">28,93</td>
+<td>28,93</td>
+<td>28,93</td>
+<td>28,93</td>
 </tr>
 <tr>
 <td>59</td>
 <td>59-топ</td>
-<td>22,56</td>
-<td>22,56</td>
-<td>22,56</td>
-<td colspan="2">22,56</td>
-<td>22,56</td>
-<td>22,56</td>
-<td>22,56</td>
+<td>29,75</td>
+<td>29,75</td>
+<td>29,75</td>
+<td colspan="2">29,75</td>
+<td>29,75</td>
+<td>29,75</td>
+<td>29,75</td>
 </tr>
 <tr>
 <td>60</td>
 <td>60-топ</td>
-<td>3,07</td>
-<td>3,07</td>
-<td>3,07</td>
-<td colspan="2">3,07</td>
-<td>3,07</td>
-<td>3,07</td>
-<td>3,07</td>
+<td>4,73</td>
+<td>4,73</td>
+<td>4,73</td>
+<td colspan="2">4,73</td>
+<td>4,73</td>
+<td>4,73</td>
+<td>4,73</td>
 </tr>
 <tr>
 <td>61</td>
 <td>61-топ</td>
-<td>18,74</td>
-<td>18,74</td>
-<td>18,74</td>
-<td colspan="2">18,74</td>
-<td>18,74</td>
-<td>18,74</td>
-<td>18,74</td>
+<td>27,25</td>
+<td>27,25</td>
+<td>27,25</td>
+<td colspan="2">27,25</td>
+<td>27,25</td>
+<td>27,25</td>
+<td>27,25</td>
 </tr>
 <tr>
 <td>62</td>
 <td>62-топ</td>
-<td>28,72</td>
-<td>28,72</td>
-<td>28,72</td>
-<td colspan="2">28,72</td>
-<td>28,72</td>
-<td>28,72</td>
-<td>28,72</td>
+<td>29,58</td>
+<td>29,58</td>
+<td>29,58</td>
+<td colspan="2">29,58</td>
+<td>29,58</td>
+<td>29,58</td>
+<td>29,58</td>
 </tr>
 <tr>
 <td>63</td>
@@ -752,34 +756,89 @@
 <tr>
 <td>64</td>
 <td>64-топ</td>
-<td>30,02</td>
-<td>30,02</td>
-<td>30,02</td>
-<td colspan="2">30,02</td>
-<td>30,02</td>
-<td>30,02</td>
-<td>30,02</td>
+<td>32,91</td>
+<td>32,91</td>
+<td>32,91</td>
+<td colspan="2">32,91</td>
+<td>32,91</td>
+<td>32,91</td>
+<td>32,91</td>
 </tr>
 <tr>
 <td>65</td>
 <td>65-топ</td>
-<td>30,20</td>
-<td>30,20</td>
-<td>30,20</td>
-<td colspan="2">30,20</td>
-<td>30,20</td>
-<td>30,20</td>
-<td>30,20</td>
+<td>39,20</td>
+<td>39,20</td>
+<td>39,20</td>
+<td colspan="2">39,20</td>
+<td>39,20</td>
+<td>39,20</td>
+<td>39,20</td>
 </tr>
 <tr>
 <td>66</td>
 <td>66-топ</td>
-<td>29,65</td>
-<td>29,65</td>
-<td>29,65</td>
-<td colspan="2">29,65</td>
-<td>29,65</td>
-<td>29,65</td>
-<td>29,65</td>
+<td>38,03</td>
+<td>38,03</td>
+<td>38,03</td>
+<td colspan="2">38,03</td>
+<td>38,03</td>
+<td>38,03</td>
+<td>38,03</td>
+</tr>
+<tr>
+<td>67</td>
+<td>67-топ</td>
+<td>2,95</td>
+<td>2,95</td>
+<td>2,95</td>
+<td colspan="2">2,95</td>
+<td>2,95</td>
+<td>2,95</td>
+<td>2,95</td>
+</tr>
+<tr>
+<td>68</td>
+<td>68-топ</td>
+<td>29,35</td>
+<td>29,35</td>
+<td>29,35</td>
+<td colspan="2">29,35</td>
+<td>29,35</td>
+<td>29,35</td>
+<td>29,35</td>
+</tr>
+<tr>
+<td>69</td>
+<td>69-топ</td>
+<td>30,18</td>
+<td>30,18</td>
+<td>30,18</td>
+<td colspan="2">30,18</td>
+<td>30,18</td>
+<td>30,18</td>
+<td>30,18</td>
+</tr>
+<tr>
+<td>70</td>
+<td>70-топ</td>
+<td>41,21</td>
+<td>41,21</td>
+<td>41,21</td>
+<td colspan="2">41,21</td>
+<td>41,21</td>
+<td>41,21</td>
+<td>41,21</td>
+</tr>
+<tr>
+<td>71</td>
+<td>71-топ</td>
+<td>48,04</td>
+<td>48,04</td>
+<td>48,04</td>
+<td colspan="2">48,04</td>
+<td>48,04</td>
+<td>48,04</td>
+<td>48,04</td>
 </tr>
 </table>
