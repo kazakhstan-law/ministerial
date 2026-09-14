@@ -63,12 +63,19 @@ versions:
   cause:
     code: '229008'
     key: V2600039613
+- date: 2026-09-14
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '229008'
+    key: V2600039613
 version_date:
-  kaz: 2026-08-14
-  rus: 2026-08-14
+  kaz: 2026-09-14
+  rus: 2026-09-14
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/210901/kaz/14.08.2026
-  rus: https://zan.gov.kz/client/#!/doc/210901/rus/14.08.2026
+  kaz: https://zan.gov.kz/client/#!/doc/210901/kaz/14.09.2026
+  rus: https://zan.gov.kz/client/#!/doc/210901/rus/14.09.2026
 caused_by:
   code: '229008'
   key: V2600039613
