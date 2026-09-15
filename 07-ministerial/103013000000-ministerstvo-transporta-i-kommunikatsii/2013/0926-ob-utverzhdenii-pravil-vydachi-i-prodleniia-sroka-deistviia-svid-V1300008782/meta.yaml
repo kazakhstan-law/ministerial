@@ -108,17 +108,24 @@ versions:
   cause:
     code: '228349'
     key: V2600039459
+- date: 2026-09-15
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '227663'
+    key: V2600039290
 version_date:
-  kaz: 2026-08-18
-  rus: 2026-08-18
+  kaz: 2026-09-15
+  rus: 2026-09-15
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/75438/kaz/18.08.2026
-  rus: https://zan.gov.kz/client/#!/doc/75438/rus/18.08.2026
+  kaz: https://zan.gov.kz/client/#!/doc/75438/kaz/15.09.2026
+  rus: https://zan.gov.kz/client/#!/doc/75438/rus/15.09.2026
 caused_by:
-  code: '228349'
-  key: V2600039459
-  requisite: Приказ Министра транспорта Республики Казахстан от 30 июля 2026 года № 198. Зарегистрирован в Министерстве юстиции Республики Казахстан 31 июля 2026 года № 39459
+  code: '227663'
+  key: V2600039290
+  requisite: Приказ Министра транспорта Республики Казахстан от 13 июля 2026 года № 179. Зарегистрирован в Министерстве юстиции Республики Казахстан 13 июля 2026 года № 39290
   title:
     rus: О внесении изменений в некоторые приказы
     kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/228349/rus
+  link: https://zan.gov.kz/client/#!/doc/227663/rus
