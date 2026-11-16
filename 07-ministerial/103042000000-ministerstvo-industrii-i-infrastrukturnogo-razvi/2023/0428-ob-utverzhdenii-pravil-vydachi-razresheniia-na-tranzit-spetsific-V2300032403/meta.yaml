@@ -24,12 +24,19 @@ versions:
   cause:
     code: '229937'
     key: V2600039861
+- date: 2026-11-16
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '229937'
+    key: V2600039861
 version_date:
-  kaz: 2026-09-10
-  rus: 2026-09-10
+  kaz: 2026-11-16
+  rus: 2026-11-16
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/180609/kaz/10.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/180609/rus/10.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/180609/kaz/16.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/180609/rus/16.11.2026
 caused_by:
   code: '229937'
   key: V2600039861
