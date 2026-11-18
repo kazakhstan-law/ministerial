@@ -18,9 +18,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-11-18
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '230094'
+    key: V2600039893
 version_date:
-  kaz: 2015-04-30
-  rus: 2015-04-30
+  kaz: 2026-11-18
+  rus: 2026-11-18
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/93922/kaz/30.04.2015
-  rus: https://zan.gov.kz/client/#!/doc/93922/rus/30.04.2015
+  kaz: https://zan.gov.kz/client/#!/doc/93922/kaz/18.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/93922/rus/18.11.2026
+caused_by:
+  code: '230094'
+  key: V2600039893
+  requisite: Приказ и.о. Министра транспорта Республики Казахстан от 15 сентября 2026 года № 249. Зарегистрирован в Министерстве юстиции Республики Казахстан 16 сентября 2026 года № 39893
+  title:
+    rus: О внесении изменений в некоторые приказы
+    kaz: Кейбір бұйрықтарға өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/230094/rus
