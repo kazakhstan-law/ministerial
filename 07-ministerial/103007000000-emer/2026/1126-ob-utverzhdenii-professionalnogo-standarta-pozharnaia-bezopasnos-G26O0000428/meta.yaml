@@ -1,0 +1,26 @@
+key: G26O0000428
+akn: /akn/kz/act/2026-11-26/G26O0000428
+act_code: '232653'
+requisite: Приказ и.о. Министра по чрезвычайным ситуациям Республики Казахстан от 26 ноября 2026 года № 428
+title:
+  rus: Об утверждении профессионального стандарта «Пожарная безопасность»
+  kaz: «Өрт қауіпсіздігі» кәсіби стандартын бекіту туралы
+form: ПРИК
+type_codes:
+- ПРИК
+- СТНД
+approved_on: 2026-11-26
+in_force_from: 2026-11-26
+approved_by:
+- '103007000000'
+versions:
+- date: 2026-11-26
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-26
+  rus: 2026-11-26
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232653/kaz/26.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/232653/rus/26.11.2026
