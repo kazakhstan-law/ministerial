@@ -1,0 +1,26 @@
+key: G26TS000242
+akn: /akn/kz/act/2026-12-10/G26TS000242
+act_code: '233060'
+requisite: Приказ Министра туризма и спорта Республики Казахстан от 10 декабря 2026 года № 242
+title:
+  rus: Об утверждении профессиональных стандартов в сфере туристской деятельности
+  kaz: Туристік қызмет саласындағы кәсіптік стандарттарды бекіту туралы
+form: ПРИК
+type_codes:
+- ПРИК
+- СТНД
+approved_on: 2026-12-10
+in_force_from: 2026-12-28
+approved_by:
+- '103014000000'
+versions:
+- date: 2026-12-10
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-10
+  rus: 2026-12-10
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233060/kaz/10.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/233060/rus/10.12.2026
