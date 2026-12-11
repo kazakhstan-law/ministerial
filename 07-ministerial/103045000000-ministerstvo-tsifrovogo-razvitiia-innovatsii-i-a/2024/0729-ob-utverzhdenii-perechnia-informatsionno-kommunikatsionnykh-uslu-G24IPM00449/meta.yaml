@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/202244/kaz/29.07.2024
   rus: https://zan.gov.kz/client/#!/doc/202244/rus/29.07.2024
+repealed_on: 2026-12-18
+repealed_by:
+  code: '233354'
+  key: G26IPM00731
+  requisite: Приказ и.о. Министра искусственного интеллекта и цифрового развития Республики Казахстан от 11 декабря 2026 года № 731/НҚ
+  title:
+    rus: О признании утратившим силу некоторых приказов
+    kaz: Кейбір бұйрықтардың күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/233354/rus
