@@ -1,0 +1,25 @@
+key: G26CL00047M
+akn: /akn/kz/act/2026-12-14/G26CL00047M
+act_code: '234502'
+requisite: Решение Хромтауского районного маслихата Актюбинской области от 14 декабря 2026 года № 47
+title:
+  rus: Об утверждении бюджета Кудыксайского сельского округа на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған Құдықсай ауылдық округінің бюджетін бекіту туралы
+form: ПРИК
+type_codes:
+- ПРИК
+approved_on: 2026-12-14
+in_force_from: 2027-01-01
+approved_by:
+- '153013000002'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234502/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234502/rus/14.12.2026
