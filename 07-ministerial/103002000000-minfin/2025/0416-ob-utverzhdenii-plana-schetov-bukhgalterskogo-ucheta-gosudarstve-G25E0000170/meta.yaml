@@ -64,17 +64,25 @@ versions:
   cause:
     code: '229390'
     key: G26E0000582
+- date: 2026-12-14
+  portal_date: 2026-11-27
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232702'
+    key: G26E0000804
 version_date:
-  kaz: 2026-08-27
-  rus: 2026-08-27
+  kaz: 2026-11-27
+  rus: 2026-11-27
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/209210/kaz/27.08.2026
-  rus: https://zan.gov.kz/client/#!/doc/209210/rus/27.08.2026
+  kaz: https://zan.gov.kz/client/#!/doc/209210/kaz/27.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/209210/rus/27.11.2026
 caused_by:
-  code: '229390'
-  key: G26E0000582
-  requisite: Приказ Министра финансов Республики Казахстан от 27 августа 2026 года № 582
+  code: '232702'
+  key: G26E0000804
+  requisite: Приказ Министра финансов Республики Казахстан от 27 ноября 2026 года № 804
   title:
     rus: О внесении изменений в некоторые приказы Министра финансов Республики Казахстан
     kaz: Қазақстан Республикасы Қаржы министрінің кейбір бұйрықтарына өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/229390/rus
+  link: https://zan.gov.kz/client/#!/doc/232702/rus
