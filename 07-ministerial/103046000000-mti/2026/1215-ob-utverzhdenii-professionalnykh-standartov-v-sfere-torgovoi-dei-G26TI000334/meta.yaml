@@ -1,0 +1,26 @@
+key: G26TI000334
+akn: /akn/kz/act/2026-12-15/G26TI000334
+act_code: '234223'
+requisite: Приказ Министра и.о. торговли и интеграции Республики Казахстан от 15 декабря 2026 года № 334-НҚ
+title:
+  rus: Об утверждении профессиональных стандартов в сфере торговой деятельности
+  kaz: Сауда қызметі саласындағы кәсіптік стандарттарды бекіту туралы
+form: ПРИК
+type_codes:
+- ПРИК
+- СТНД
+approved_on: 2026-12-15
+in_force_from: 2027-01-08
+approved_by:
+- '103046000000'
+versions:
+- date: 2026-12-15
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-15
+  rus: 2026-12-15
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234223/kaz/15.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234223/rus/15.12.2026

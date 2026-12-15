@@ -1,0 +1,26 @@
+key: G26IK000380
+akn: /akn/kz/act/2026-12-15/G26IK000380
+act_code: '233732'
+requisite: Приказ и.о. Министра транспорта Республики Казахстан от 15 декабря 2026 года № 380
+title:
+  rus: Об утверждении профессионального стандарта «Логистика оптового бизнеса»
+  kaz: «Көтерме бизнес логистикасы» кәсіби стандартты бекіту туралы
+form: ПРИК
+type_codes:
+- ПРИК
+- СТНД
+approved_on: 2026-12-15
+in_force_from: 2026-12-22
+approved_by:
+- '103051000000'
+versions:
+- date: 2026-12-15
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-15
+  rus: 2026-12-15
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233732/kaz/15.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/233732/rus/15.12.2026
