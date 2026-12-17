@@ -1,0 +1,26 @@
+key: G26JVM00510
+akn: /akn/kz/act/2026-12-17/G26JVM00510
+act_code: '234364'
+requisite: Приказ Министра энергетики Республики Казахстан от 17 декабря 2026 года № 510-н/қ
+title:
+  rus: Об утверждении профессиональных стандартов в области возобновляемых источников энергии
+  kaz: Жаңартылатын энергия көздері саласындағы кәсіптік стандартты бекіту туралы
+form: ПРИК
+type_codes:
+- ПРИК
+- СТНД
+approved_on: 2026-12-17
+in_force_from: 2027-01-08
+approved_by:
+- '103036000000'
+versions:
+- date: 2026-12-17
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-17
+  rus: 2026-12-17
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234364/kaz/17.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234364/rus/17.12.2026
